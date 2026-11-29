@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "haru3d.html", "en": "haru3d.en.html", "zh": "haru3d.zh.html", "ja": "haru3d.ja.html", "uz": "haru3d.uz.html", "ru": "haru3d.ru.html", "vi": "haru3d.vi.html"}, "cur": "ru", "auto": true, "key": "ahn_boat_lab_town_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2 этаж · Трёхмерная лаборатория Хару — Ahn-boat Lab Town</title>
+<meta name="description" content="Второй этаж лаборатории-города. В огромном зале с координатами ассистент Хару проводит опыты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+<style>
+/* 2층 · 조수 하루의 3차원 실험실
+   랩타운과 같은 흰 툰(흰 종이 · 검은 외곽선 · 딱딱한 그림자). 방 전체가 x·y·z 좌표 격자(32×12×32)이고,
+   실험대가 좌표 위에 놓인다. 실험대 목록은 아래 STATIONS 한 곳에서 고친다.
+   새 회차는 STATIONS에 한 줄만 더하면 된다. pos를 비우면 SLOTS의 다음 빈자리(바닥 먼저, 그다음 공중)에 놓인다.
+   안내 영상: assets/haru3d/guide.mp4 (무음) — 처음 들어올 때 한 번, 이후 '안내 영상' 버튼으로. */
+:root{--ink:#1f2224;--paper:#fbfaf7;--muted:#5f6663;--gold:#e0a92a;--violet:#6b4fd6;--x:#e4572e;--y:#2a9d6f;--z:#1f8fd6;
+  --display:"Do Hyeon","IBM Plex Sans KR",system-ui,sans-serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{background:#fff;color:var(--ink);font:15px/1.55 var(--body);overflow:hidden}
+#stage{position:fixed;inset:0}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.top{position:fixed;left:12px;right:12px;top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:5;pointer-events:none}
+.top>*{pointer-events:auto}
+.plate{display:flex;align-items:center;gap:10px;background:#fff;border:2.5px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:6px 14px 6px 8px}
+.led{font:700 15px var(--mono);background:var(--ink);color:#f2c744;border-radius:8px;padding:3px 9px}
+.plate b{font:22px/1.1 var(--display)}
+.plate small{display:block;font-size:11.5px;color:var(--muted)}
+.btn{min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:500 14px var(--body);box-shadow:3px 3px 0 var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.btn.gold{background:var(--gold)}
+.sp{flex:1}
+.hud{position:fixed;left:12px;bottom:12px;z-index:5;background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:3px 3px 0 var(--ink);padding:8px 12px;font:12.5px/1.5 var(--mono)}
+.hud b{font-weight:700}.hud .x{color:var(--x)}.hud .y{color:var(--y)}.hud .z{color:var(--z)}
+.panel{position:fixed;right:12px;top:78px;width:min(360px,calc(100% - 24px));z-index:6;background:#fff;border:2.5px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:14px}
+.panel .say{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;margin-bottom:10px}
+.panel .say img{width:64px;height:64px;border-radius:50%;border:2px solid var(--ink);object-fit:cover;background:#dfe3ea}
+.panel .say p{margin:0;font-size:14px;background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;padding:8px 10px}
+.panel h2{margin:0 0 2px;font:24px/1.2 var(--display)}
+.panel .co{font:12.5px var(--mono);color:var(--muted)}
+.panel .co b{color:var(--ink)}
+.panel p.d{margin:8px 0;font-size:14px}
+.panel .stats{display:flex;gap:16px;margin:8px 0}
+.panel .stats b{display:block;font:700 20px var(--mono)}
+.panel .stats span{font-size:11.5px;color:var(--muted)}
+.panel .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.list{position:fixed;right:12px;bottom:12px;z-index:5;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 260px);max-height:104px;overflow-y:auto;padding:2px 4px 4px 2px}
+.list button{flex:none;min-height:44px;padding:0 12px;border:2px solid var(--ink);border-radius:99px;background:#fff;font:500 13px var(--body);cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+.list button.lock{background:#f1f1ee;color:var(--muted);border-style:dashed}
+.list button.on{background:#fff4d6}
+.guide{position:fixed;inset:0;z-index:20;background:rgba(20,18,30,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.gbox{display:grid;grid-template-columns:auto minmax(0,380px);gap:18px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--ink);padding:16px;max-height:calc(100% - 20px)}
+.gbox video{height:min(72vh,640px);aspect-ratio:9/16;border-radius:12px;border:2px solid var(--ink);background:#000;display:block}
+.gbox .kick{font:700 12px var(--mono);letter-spacing:.1em;color:var(--violet)}
+.gbox h1{margin:4px 0 8px;font:34px/1.1 var(--display)}
+.gbox p{margin:0 0 10px;font-size:15px}
+.gbox ol{margin:0 0 14px;padding-left:20px;font-size:14px;color:#3a4048}
+.gbox .bar{height:4px;background:#e6e6e2;border-radius:2px;overflow:hidden;margin-bottom:12px}.gbox .bar i{display:block;height:100%;width:0;background:var(--gold)}
+.hint{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:5;background:var(--ink);color:#fff;border-radius:99px;padding:6px 14px;font-size:13px;transition:opacity .6s}
+@media (max-width:760px){
+  .plate b{font-size:18px}.plate small{display:none}.lw{display:none}.top .sp{display:none}.hint{bottom:118px}
+  .panel{top:auto;bottom:118px;right:8px;left:8px;width:auto;max-height:46vh;overflow:auto}
+  .list{left:8px;right:8px;max-width:none;justify-content:flex-start;bottom:8px;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;max-height:none}
+  .hud{bottom:64px;left:8px;font-size:11.5px}
+  .gbox{grid-template-columns:1fr;justify-items:center;overflow:auto}.gbox video{height:44vh}.gbox h1{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+<link rel="alternate" hreflang="ko" href="haru3d.html"><link rel="alternate" hreflang="en" href="haru3d.en.html"><link rel="alternate" hreflang="zh-CN" href="haru3d.zh.html"><link rel="alternate" hreflang="ja" href="haru3d.ja.html"><link rel="alternate" hreflang="uz" href="haru3d.uz.html"><link rel="alternate" hreflang="ru" href="haru3d.ru.html"><link rel="alternate" hreflang="vi" href="haru3d.vi.html"><link rel="alternate" hreflang="x-default" href="haru3d.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body>
+<div id="stage"></div>
+<div class="top">
+  <div class="plate"><span class="led">2F</span><div><b>Трёхмерная лаборатория Хару</b><small>Ahn-boat Lab Town · комната с координатами</small></div></div>
+  <span class="sp"></span>
+  <button class="btn" id="bGuide" type="button">▶ <span class="lw">Обзорное видео</span></button>
+  <button class="btn" id="bHome" type="button">⌖ <span class="lw">Вернуть вид</span></button>
+  <a class="btn gold" id="bElev" href="index.html">🛗 <span class="lw">Лифт · </span>на 1 этаж</a>
+</div>
+<div class="hud" id="hud" aria-live="off"></div>
+<div class="list" id="list" aria-label="Стол опытов"></div>
+<section class="panel" id="panel" hidden aria-live="polite"></section>
+<div class="hint" id="hint">Тяните, чтобы повернуть, и нажмите на стол опытов</div>
+
+<div class="guide" id="guide" hidden role="dialog" aria-modal="true" aria-labelledby="gTitle">
+  <div class="gbox">
+    <video id="gVid" src="assets/haru3d/guide.mp4" poster="assets/haru3d/guide_poster.webp" muted playsinline preload="auto"></video>
+    <div>
+      <div class="kick">2F · HARU'S 3D LAB</div>
+      <h1 id="gTitle">Трёхмерная лаборатория Хару</h1>
+      <p>Добро пожаловать, я ассистент Хару. Пол и стены этой комнаты сделаны из координат. У каждого стола опытов есть место (x, y, z), и я хожу между ними и провожу опыты.</p>
+      <ol>
+        <li>Тяните, чтобы повернуть комнату; колёсиком или двумя пальцами приблизьте.</li>
+        <li>Нажмите на светящийся стол опытов — появятся описание опыта и цифры результата.</li>
+        <li>Кнопкой «Войти в лабораторию» откройте страницу этого опыта.</li>
+      </ol>
+      <div class="bar"><i id="gBar"></i></div>
+      <button class="btn gold" id="gGo" type="button">Войти в лабораторию</button>
+      <button class="btn" id="gAgain" type="button">↺ Смотреть снова</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+'use strict';
+/* ---------- 실험대 (회차를 더할 때는 여기 한 줄) ---------- */
+const STATIONS=[
+  {ep:"EP.01",title:"Дропаут нейронов",pos:[12,0,12],open:true,holo:"dropout",
+   desc:"Если при обучении выключать половину нейронов, ошибка на новых точках уменьшается в 3 раза. Одну и ту же сеть 1-64-1 обучили дважды для сравнения.",
+   stats:[["0.135","Ошибка обычной сети","#e4572e"],["0.045","Ошибка сети с дропаутом","#1f8fd6"]],
+   url:"https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
+   line:"Вот первый стол! Учим сеть, выключая нейроны по половине."},
+  {ep:"EP.02",title:"Замороженные и добавочные LoRA",pos:[16,0,4],open:true,holo:"lora",
+   desc:"Большую матрицу W распознавателя цифр заморозили и учили только тонкие B и A, чтобы научить её переворачивать цифры. Выключатель возвращает исходную сеть.",
+   stats:[["91.8%","Перевёрнутые цифры · LoRA вкл","#1f8fd6"],["1 536 шт.","Выученные веса · 4,7% от W","#e0a92a"]],
+   url:"https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/",
+   line:"Второй стол! Большую W заморозили, включали и выключали только тонкие B и A."},
+  {ep:"EP.03",title:"Сеть, скользящая фильтром (CNN)",pos:[4,0,16],open:true,holo:"cnn",
+   desc:"Кошку, которую видели только слева, перенесли вправо: обычная сеть угадала 25,8%, CNN — 98,0%. У CNN весов в 23 раза меньше.",
+   stats:[["25.8%","Обычная сеть · перенесённая картинка","#e4572e"],["98.0%","CNN · перенесённая картинка","#1f8fd6"]],
+   url:"https://adminmrobo.github.io/CNN-neural-network-tutorial/",
+   line:"Провели фильтр 3×3 по картинке. Даже перенесённую кошку узнаёт!"},
+  {ep:"EP.04",title:"Как далеко Сия и Моа",pos:[5,0,5],open:true,holo:"distance",
+   desc:"Часть 1 · Расстояние в пространстве: мы измерили расстояние между Сией и Моа евклидовым, манхэттенским, чебышёвским, минковским, косинусным и гаверсинусным способами. Часть 2 · Одно и то же или нет: подлинный штамп Доктора мы отличили от подделки по расстоянию Хэмминга (0.900) и с помощью ИИ-модели (1.000), а пиратские фигурки измерили по Жаккару и Дайсу.",
+   stats:[["9.899","Евклидово · Сия ↔ Моа","#e0a92a"],["0.990","Косинусное · два отзыва","#1f8fd6"]],
+   url:"https://adminmrobo.github.io/Distance-metrics-tutorial/",
+   line:"Расстояние между Сией и Моа измерили девятью линейками. Часть 1 — расстояние, часть 2 — одно ли это!"},
+  {ep:"EP.05",title:"Разрезаем текст на кусочки — токенизация (BPE)",pos:[11,5,4],open:true,holo:"bpe",
+   desc:"Английский текст из 177 символов разрезали по одному, а затем 30 раз склеили самую частую пару. Получилось 66 токенов. Хару, считая, запыхалась, а Сия и Моа помогли.",
+   stats:[["177 → 66","Символы → токены","#1f8fd6"],["2,7×","Сокращённая длина","#e0a92a"]],
+   url:"https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
+   line:"На воздушном столе разрезали текст. Считать 30 раз запыхалась, но Сия и Моа помогли!"},
+  {ep:"EP.06",title:"Классическое машинное обучение от АбаБота",pos:[4,0,10],open:true,holo:"classic",
+   desc:"На счётах АбаБота прокрутили SVM, KNN, K-means, PCA и bias–variance. Опорных точек, определяющих границу, — 3 из 80; две оси сохранили 98,9% разброса.",
+   stats:[["3 / 80","Опорные векторы · точки, задающие границу","#1f8fd6"],["0.989","Доля, сохранённая двумя осями PCA","#e0a92a"]],
+   url:"https://adminmrobo.github.io/haru_3d_classic_learning_model_02_lab/",
+   line:"Глядя на счёты АбаБота, вспомнили «классику». Разделяли, группировали, сжимали и измеряли!"},
+  {ep:"EP.07",title:"Три измерения X1·X2·X3 — обучение с учителем",open:true,holo:"supervised",
+   desc:"Мы нанесли 400 пансионов на три оси — площадь, число комнат и возраст здания — и разобрали пять сцен обучения с учителем. На 100 незнакомых пансионах одно дерево угадало 0.850, а лес из 100 деревьев — 0.910.",
+   stats:[["0.862","Плоскость линейной регрессии R²","#1f8fd6"],["0.850 → 0.910","Одно дерево → лес","#e0a92a"]],
+   url:"https://adminmrobo.github.io/haru_3d_classic_learning_model_01_lab/",
+   line:"Новые признаки называются x1, x2, x3, поэтому вспомнились три оси. Попробуйте угадать цены домов!"},
+  {ep:"EP.08",title:"Задание доктора — тренировка оптимизации",open:true,holo:"optimization",
+   desc:"Берём карточку задания от Доктора и вместе с Сией и Моа тренируем оптимизацию. Часть 1, градиентный компас: длина градиента 7.211, самое крутое направление — 56°. Части 2–6 в разработке.",
+   stats:[["7.211","Длина градиента","#1f8fd6"],["56°","Самое крутое направление","#e0a92a"]],
+   url:"https://adminmrobo.github.io/haru_3d_optimization_01/",
+   line:"Это задание доктора! Начнём с компаса градиента."},
+  {ep:"EP.09",title:"Пансион без ценников — обучение без учителя",open:true,holo:"unsupervised",
+   desc:"EP.07 В 400 пансионах пропали ценники. В координатной комнате остались только серые точки; мы поискали в них группы, и совпадение со скрытыми районами составило 0.649 у K-means и 0.996 у DBSCAN. Из 10 домов, на которые указал лес изоляции, 8 действительно стоят на отшибе.",
+   stats:[["0.649 → 0.996","Совпадение со скрытыми районами · K-means → DBSCAN","#1f8fd6"],["8 / 10","Одинокие дома, найденные лесом изоляции","#e0a92a"]],
+   url:"https://adminmrobo.github.io/haru_3d_unsupervised_learning_01_lab/",
+   line:"Ценники пропали, и все точки стали серыми. Искали группы без ответов!"},
+  {ep:"EP.10",title:"Вместо ответа — капля мёда: обучение с подкреплением",open:true,holo:"rl",
+   desc:"Дрозофила летает по решётке 7×7×7; без правильных ответов, только по наградам +1 за мёд и −1 за паутину, она выучила путь. Случайным полётом паутину она задевает в среднем за 35,9 шага, после обучения самый короткий путь — 18 шагов. Если положить маленький мёд рядом со стартом, только любопытная дрозофила полетит за большим.",
+   stats:[["35.9 → 18.0","Шаги · случайно → после обучения","#e0a92a"],["0% → 100%","Если бы B · обычная → любопытная дрозофила","#1f8fd6"]],
+   url:"https://adminmrobo.github.io/haru_3d_reinforcement_learning_01_lab/",
+   line:"Вместо ответа — капля мёда! Дрозофила полетала, а АбаБот считал и выучил путь."},
+  {ep:"EP.11",title:"АбаБот учится на ошибках — перцептрон · функция потерь · регуляризация",open:true,holo:"perceptron",
+   desc:"Мы нанесли 660 писем на координаты (ссылки, число символов, восклицательные знаки), и АбаБот отделил спам. Простые письма после 14 правок дали 1.000, а сложные поднялись с 0.683 на двух нижних осях до 0.983 с осью числа символов и стандартизацией.",
+   stats:[["1.000","Простые письма · перцептрон исправил 14 раз","#e0a92a"],["0.683 → 0.983","Трудные письма · две оси → три оси + стандартизация","#1f8fd6"]],
+   url:"https://adminmrobo.github.io/haru_3d_neural_net_learns_01_lab/",
+   line:"Каждый раз, когда АбаБот ошибался, он немного поворачивал линию. Похвала — и экран зелёный!"},
+  {ep:"EP.12",title:"Настройка рыбной лавки — скорость обучения, батч, эпохи и ансамбль",open:true,holo:"fish",
+   desc:"158 рыб отметили по (длине, высоте, толщине) и настраивали, не заглядывая в тест. Усреднение по 20 разбиениям подглядело в тест, и выбранный результат вырос на 4,9 п.п.; ручка C дала +5,6 п.п., лес из одного дерева — +3,2 п.п.",
+   stats:[["+4.9%p","k, подобранное по тесту · завышение","#e4572e"],["+5.6%p · +3.2%p","Ручка C · одно дерево → лес","#e0a92a"]],
+   url:"https://adminmrobo.github.io/haru_3d_fish_market_tuning_01_lab/",
+   line:"Тест заперт до конца! Прокрутили четыре слоя: разбиение, веса, ручки и объединение."},
+  // EP.13부터: {ep:"EP.13",title:"…",open:true,holo:"…",desc:"…",stats:[…],url:"…",line:"…"} — pos를 비우면 SLOTS에서 자동 배정
+];
+const ROOM={w:32,h:12,d:32};
+/* 미리 정해 둔 빈자리: 실험대끼리 5 이상, 벽에서 2 이상, 공중 실험대는 바닥 실험대와 수평 3 이상 떨어짐.
+   바닥 18곳을 먼저 쓰고, 그다음 공중(y = 6) 13곳을 쓴다. 기존 EP.01~05 좌표는 그대로. */
+const SLOTS=[[4,0,10],[16,0,16],[4,0,22],[22,0,4],[10,0,22],[22,0,10],[16,0,22],[22,0,16],[22,0,22],[4,0,28],[28,0,4],[10,0,28],[28,0,10],[16,0,28],[28,0,16],[22,0,28],[28,0,22],[28,0,28],
+  [7,6,13],[7,6,19],[19,6,7],[13,6,19],[19,6,13],[19,6,19],[7,6,25],[25,6,7],[13,6,25],[25,6,13],[19,6,25],[25,6,19],[25,6,25]];
+{const used=new Set(STATIONS.filter(s=>s.pos).map(s=>s.pos.join(",")));const free=SLOTS.filter(p=>!used.has(p.join(",")));
+ STATIONS.forEach(s=>{if(!s.pos){s.pos=free.shift();if(!s.pos)console.warn("Свободных мест нет:",s.ep)}});}
+const C={ink:0x1f2224,grid:0xc9ced6,grid2:0xe6e9ee,wall:0xffffff,floor:0xfbfaf7,x:0xe4572e,y:0x2a9d6f,z:0x1f8fd6,cyan:0x2bb3e6,gold:0xe0a92a,lock:0xb7bcc6};
+const $=s=>document.querySelector(s);
+const HARU_FACE="assets/expr/asst_E07.webp";
+const POSES={wave:"assets/pose/asst_wave.webp",present:"assets/pose/asst_present.webp",think:"assets/pose/asst_think.webp",type:"assets/pose/asst_type.webp",cheer:"assets/pose/asst_cheer.webp",check:"assets/pose/asst_check.webp"};
+
+/* ---------- three ---------- */
+const stage=$("#stage"),renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.setClearColor(0xffffff);stage.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.fog=new THREE.Fog(0xffffff,70,140);
+const cam=new THREE.PerspectiveCamera(48,1,.1,200);
+const HOME={pos:new THREE.Vector3(30,19,34),tgt:new THREE.Vector3(10,2.5,11)};   // 처음엔 EP.01~05가 모인 쪽을 보고, 끌면 방 전체가 보인다
+cam.position.copy(HOME.pos);
+const ctl=new THREE.OrbitControls(cam,renderer.domElement);ctl.target.copy(HOME.tgt);ctl.enableDamping=true;ctl.dampingFactor=.08;ctl.minDistance=6;ctl.maxDistance=95;ctl.maxPolarAngle=Math.PI*.49;
+scene.add(new THREE.HemisphereLight(0xffffff,0xdfe3ea,.95));const sun=new THREE.DirectionalLight(0xffffff,.45);sun.position.set(20,30,10);scene.add(sun);
+
+function outline(geo,mesh,col=C.ink){const e=new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:col}));mesh.add(e);return e}
+function label(text,opt={}){const pad=14,fs=opt.size||44,cv=document.createElement("canvas"),g=cv.getContext("2d");g.font=`${opt.w||700} ${fs}px "IBM Plex Sans KR","Do Hyeon",sans-serif`;
+  const lines=String(text).split("\n"),tw=Math.max(...lines.map(l=>g.measureText(l).width));cv.width=Math.ceil(tw+pad*2);cv.height=Math.ceil(lines.length*fs*1.25+pad*1.6);
+  g.font=`${opt.w||700} ${fs}px "IBM Plex Sans KR","Do Hyeon",sans-serif`;if(opt.bg!==false){g.fillStyle=opt.bg||"#ffffff";g.strokeStyle="#1f2224";g.lineWidth=5;const r=16;g.beginPath();g.roundRect?g.roundRect(3,3,cv.width-6,cv.height-6,r):g.rect(3,3,cv.width-6,cv.height-6);g.fill();g.stroke()}
+  g.fillStyle=opt.col||"#1f2224";g.textBaseline="top";lines.forEach((l,i)=>g.fillText(l,pad,pad*.8+i*fs*1.25));
+  const tx=new THREE.CanvasTexture(cv);tx.anisotropy=4;const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:opt.depth??true,transparent:true}));const s=(opt.scale||.012);sp.scale.set(cv.width*s,cv.height*s,1);sp.renderOrder=opt.depth===false?10:1;return sp}
+
+/* room: floor + three walls with coordinate grids */
+function gridPlane(w,h,step,minor){const pts=[],pts2=[];for(let x=0;x<=w;x+=minor)(x%step===0?pts:pts2).push(x,0,0,x,h,0);for(let y=0;y<=h;y+=minor)(y%step===0?pts:pts2).push(0,y,0,w,y,0);
+  const g=new THREE.Group(),mk=(a,c)=>{const geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.Float32BufferAttribute(a,3));return new THREE.LineSegments(geo,new THREE.LineBasicMaterial({color:c}))};g.add(mk(pts2,C.grid2));g.add(mk(pts,C.grid));return g}
+const room=new THREE.Group();scene.add(room);
+{const f=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.d),new THREE.MeshLambertMaterial({color:C.floor}));f.rotation.x=-Math.PI/2;f.position.set(ROOM.w/2,0,ROOM.d/2);room.add(f);f.name="floor";
+ const gf=gridPlane(ROOM.w,ROOM.d,2,1);gf.rotation.x=Math.PI/2;gf.position.y=.01;room.add(gf);
+ const wb=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.h),new THREE.MeshLambertMaterial({color:C.wall}));wb.position.set(ROOM.w/2,ROOM.h/2,0);room.add(wb);
+ const gb=gridPlane(ROOM.w,ROOM.h,2,1);gb.position.z=.01;room.add(gb);
+ const wl=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.d,ROOM.h),new THREE.MeshLambertMaterial({color:0xf7f8fa}));wl.rotation.y=Math.PI/2;wl.position.set(0,ROOM.h/2,ROOM.d/2);room.add(wl);
+ const gl=gridPlane(ROOM.d,ROOM.h,2,1);gl.rotation.y=Math.PI/2;gl.position.set(.01,0,ROOM.d);room.add(gl);
+ // room frame
+ const fr=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(ROOM.w,ROOM.h,ROOM.d)),new THREE.LineBasicMaterial({color:C.ink}));fr.position.set(ROOM.w/2,ROOM.h/2,ROOM.d/2);room.add(fr);
+ // axes + ticks
+ const ax=(to,col,name)=>{const a=new THREE.ArrowHelper(new THREE.Vector3(...to).normalize(),new THREE.Vector3(0,0,0),to.reduce((s,v)=>s+Math.abs(v),0)+1.6,col,.9,.5);room.add(a);const l=label(name,{col:"#"+col.toString(16).padStart(6,"0"),size:56,bg:false,scale:.014});l.position.set(...to.map(v=>v?v+2.6:0));room.add(l)};
+ ax([ROOM.w,0,0],C.x,"x");ax([0,ROOM.h,0],C.y,"y");ax([0,0,ROOM.d],C.z,"z");
+ for(let i=2;i<=ROOM.w;i+=2){const l=label(String(i),{size:34,bg:false,col:"#e4572e",scale:.011,w:500});l.position.set(i,.35,ROOM.d+.8);room.add(l)}
+ for(let i=2;i<=ROOM.d;i+=2){const l=label(String(i),{size:34,bg:false,col:"#1f8fd6",scale:.011,w:500});l.position.set(ROOM.w+.8,.35,i);room.add(l)}
+ for(let i=2;i<=ROOM.h;i+=2){const l=label(String(i),{size:34,bg:false,col:"#2a9d6f",scale:.011,w:500});l.position.set(.45,i,.45);room.add(l)}
+ const o=label("(0, 0, 0)",{size:30,scale:.011,w:500});o.position.set(-.9,-.4,-.9);room.add(o);
+ // 간판은 뒷벽에 붙인 판(돌지 않아 벽 뒤로 파고들지 않음)
+ {const sp=label("Трёхмерная лаборатория Хару",{size:60,scale:.024});const sg=new THREE.Mesh(new THREE.PlaneGeometry(sp.scale.x,sp.scale.y),new THREE.MeshBasicMaterial({map:sp.material.map,transparent:true}));sg.position.set(ROOM.w/2,ROOM.h-1.5,.06);room.add(sg)}
+}
+
+/* ---------- stations ---------- */
+const picks=[],holos=[];
+function lattice(){const g=new THREE.Group(),N=[],L=4,G=4;for(let l=0;l<L;l++)for(let a=0;a<G;a++)for(let b=0;b<G;b++)N.push(new THREE.Vector3(l*.7,a*.55,b*.55));
+  const r=mulberry(7),E=[];N.forEach((p,i)=>{if(i<(L-1)*G*G)for(let k=0;k<2;k++)E.push([i,(Math.floor(i/(G*G))+1)*G*G+Math.floor(r()*G*G)])});
+  const dots=N.map(p=>{const m=new THREE.Mesh(new THREE.SphereGeometry(.09,10,8),new THREE.MeshBasicMaterial({color:C.cyan}));m.position.copy(p);g.add(m);return m});
+  const lg=new THREE.BufferGeometry().setFromPoints(E.flatMap(([a,b])=>[N[a],N[b]]));const lines=new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.45}));g.add(lines);
+  g.position.set(-1.05,.2,-.82);const wrap=new THREE.Group();wrap.add(g);wrap.userData={dots,E,N,lines,step:-1};return wrap}
+function loraHolo(){const g=new THREE.Group(),R=6,K=8,sp=.32,b=[.9,-.4,.7,1,-.6,.5],a=[.6,1,-.5,.8,.3,-.9,.7,.4],dot=(r,op=1)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(r,10,8),new THREE.MeshBasicMaterial({color:C.cyan,transparent:true,opacity:op}));g.add(m);return m};
+  const W=[],S=[];for(let i=0;i<R;i++)for(let j=0;j<K;j++){const w=dot(.045,.45);w.position.set(j*sp,0,i*sp);W.push(w);const t=dot(.075);t.userData={h:.55*b[i]*a[j],i,j};S.push(t)}
+  for(let i=0;i<R;i++){const m=dot(.08);m.position.set(-.38,.55+.35*b[i],i*sp)}for(let j=0;j<K;j++){const m=dot(.08);m.position.set(j*sp,.55+.35*a[j],-.38)}
+  const lg=new THREE.BufferGeometry();lg.setAttribute("position",new THREE.BufferAttribute(new Float32Array(R*(K-1)*6+K*(R-1)*6),3));const lines=new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.6}));g.add(lines);
+  g.position.set(-1.1,.15,-.8);const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"lora",S,lines,R,K,sp,on:0};return wrap}
+/* EP.05 홀로그램: "haru is sorting the " 20글자가 합치기 0·3·9·14·23·25번째에 어떤 조각이 되는지 (실험 기록 bpe_run.json) */
+const BPE_ST=[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,2,1,1,1,1,2,1,2,1,1,1],[1,1,1,1,1,3,2,1,1,3,5],[2,1,1,4,7,5],[4,4,7,5],[4,16]];
+function bpeHolo(){const g=new THREE.Group();g.position.set(-1.25,.15,0);const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"bpe",g,step:-1};return wrap}
+function bpeStage(u,st){while(u.g.children.length){const m=u.g.children.pop();m.geometry.dispose();m.material.dispose()}
+  const L=BPE_ST[st];let x=0;L.forEach((n,i)=>{const w=n*.11,h=.12+n*.07,isNew=st>0&&n===Math.max(...L);  // 가장 긴 조각을 금색으로
+    const geo=new THREE.BoxGeometry(w-.02,h,.22),m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:isNew?C.gold:C.cyan,transparent:true,opacity:.35+.12*Math.min(n,5)}));m.position.set(x+w/2,h/2,0);u.g.add(m);
+    const e=new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:isNew?C.gold:C.cyan}));e.position.copy(m.position);u.g.add(e);x+=w+.03})}
+/* EP.03 홀로그램: 6x6 점 위로 3x3 틀이 미끄러지고, 위층 4x4 결과 점이 하나씩 켜진다 */
+function slider(){const g=new THREE.Group(),n=6,sp=.38,dots=[],outs=[],cy=1.15;
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++){const m=new THREE.Mesh(new THREE.SphereGeometry(.06,8,6),new THREE.MeshBasicMaterial({color:C.cyan}));m.position.set(c*sp,0,r*sp);g.add(m);dots.push(m)}
+  for(let r=0;r<4;r++)for(let c=0;c<4;c++){const m=new THREE.Mesh(new THREE.SphereGeometry(.075,10,8),new THREE.MeshBasicMaterial({color:0xc3cbd7}));m.position.set((c+1)*sp,cy,(r+1)*sp);g.add(m);outs.push(m)}
+  const h=sp*1.5,fg=new THREE.BufferGeometry().setFromPoints([[-h,-h],[h,-h],[h,h],[-h,h],[-h,-h]].map(([x,z])=>new THREE.Vector3(x,0,z)));const frame=new THREE.Line(fg,new THREE.LineBasicMaterial({color:C.gold}));g.add(frame);
+  const rays=new THREE.LineSegments(new THREE.BufferGeometry(),new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.5}));g.add(rays);
+  g.position.set(-(n-1)*sp/2,.2,-(n-1)*sp/2);const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"cnn",dots,outs,frame,rays,sp,cy,n,step:-1};return wrap}
+/* EP.04 홀로그램: 두 점 사이 직선·꺾인 길·한 축이 번갈아 켜지고, 그 둘레에서 '거리 1인 면'이 정팔면체 → 공 → 정육면체로 바뀐다 */
+function distHolo(){const g=new THREE.Group(),A=new THREE.Vector3(-.9,.2,.5),B=new THREE.Vector3(.9,1.3,-.4),mat=o=>new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:o});
+  [A,B].forEach(p=>{const m=new THREE.Mesh(new THREE.SphereGeometry(.1,12,10),new THREE.MeshBasicMaterial({color:C.gold}));m.position.copy(p);g.add(m)});
+  const mk=pts=>{const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),mat(.25));g.add(l);return l};
+  const paths=[mk([A,B]),mk([A,new THREE.Vector3(B.x,A.y,A.z),new THREE.Vector3(B.x,A.y,B.z),B]),mk([A,new THREE.Vector3(B.x,A.y,A.z)])];
+  const ball=new THREE.LineSegments(new THREE.BufferGeometry(),mat(.8));ball.position.set(0,.75,0);g.add(ball);
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"distance",paths,ball,step:-1};return wrap}
+function supBall(p,R=.42){const pts=[],lv=[-.8,-.4,0,.4,.8],N=40,se=(a,t)=>{const u=Math.cos(t),v=Math.sin(t),r=a*Math.pow(Math.pow(Math.abs(u),p)+Math.pow(Math.abs(v),p),-1/p);return[u*r,v*r]};
+  lv.forEach(y0=>{const a=Math.pow(Math.max(0,1-Math.pow(Math.abs(y0),p)),1/p);for(let i=0;i<N;i++){const [u1,v1]=se(a,i/N*6.2832),[u2,v2]=se(a,(i+1)/N*6.2832);pts.push(new THREE.Vector3(u1*R,y0*R,v1*R),new THREE.Vector3(u2*R,y0*R,v2*R))}});
+  lv.forEach(x0=>{const a=Math.pow(Math.max(0,1-Math.pow(Math.abs(x0),p)),1/p);for(let i=0;i<N;i++){const [u1,v1]=se(a,i/N*6.2832),[u2,v2]=se(a,(i+1)/N*6.2832);pts.push(new THREE.Vector3(x0*R,u1*R,v1*R),new THREE.Vector3(x0*R,u2*R,v2*R))}});return pts}
+/* EP.06 홀로그램: 주판 다섯 줄(SVM·KNN·K-means·PCA·편향–분산) — 한 줄씩 알이 오른쪽으로 튕겨 간다 */
+function classicHolo(){const g=new THREE.Group(),rows=[],W=2.2,ln=new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.6});
+  const fr=new THREE.BufferGeometry().setFromPoints([[-W/2-.12,.15],[W/2+.12,.15],[W/2+.12,1.75],[-W/2-.12,1.75],[-W/2-.12,.15]].map(([x,y])=>new THREE.Vector3(x,y,0)));g.add(new THREE.Line(fr,ln));
+  for(let r=0;r<5;r++){const y=.4+r*.3,rod=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-W/2,y,0),new THREE.Vector3(W/2,y,0)]);g.add(new THREE.Line(rod,ln));
+    const beads=[];for(let b=0;b<5;b++){const m=new THREE.Mesh(new THREE.SphereGeometry(.1,12,8),new THREE.MeshBasicMaterial({color:C.cyan}));m.scale.set(1.25,.8,.8);m.userData.x0=-W/2+.15+b*.22;m.userData.x1=W/2-.15-(4-b)*.22;m.position.set(m.userData.x0,y,0);g.add(m);beads.push(m)}rows.push(beads)}
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"classic",rows,step:-1,t0:0};return wrap}
+/* EP.07 홀로그램: 집 40채 점구름(비싼 집은 금색)과 가장 가까운 평면이 켜졌다 꺼진다 */
+function supervisedHolo(){const g=new THREE.Group(),r=mulberry(7),S=.9;
+  for(let i=0;i<40;i++){const x=r()*2-1,z=r()*2-1,y=.45*x-.3*z+(r()-.5)*.35,m=new THREE.Mesh(new THREE.SphereGeometry(.06,8,6),new THREE.MeshBasicMaterial({color:y>.25?C.gold:C.cyan}));m.position.set(x*S,1+y*S,z*S);g.add(m)}
+  const pts=[];for(let k=0;k<=4;k++){const t=-1+k*.5,P=(x,z)=>new THREE.Vector3(x*S,1+(.45*x-.3*z)*S,z*S);pts.push(P(-1,t),P(1,t),P(t,-1),P(t,1))}
+  const plane=new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.7}));g.add(plane);
+  const ax=[[C.x,[1.1,0,0]],[C.y,[0,1.1,0]],[C.z,[0,0,1.1]]];ax.forEach(([c,v])=>{const o=new THREE.Vector3(-S,.1,-S);g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([o,o.clone().add(new THREE.Vector3(...v))]),new THREE.LineBasicMaterial({color:c})))});
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"supervised",plane};return wrap}
+/* EP.08 홀로그램: 길쭉한 그릇 위에서 공이 기울기 반대쪽으로 한 걸음씩 내려가고, 화살표가 다음 걸음을 가리킨다 */
+function optHolo(){const g=new THREE.Group(),S=1,f=(x,z)=>.25+.55*(x*x+3*z*z)*.5,pts=[],N=8;
+  for(let i=0;i<=N;i++){const t=-1+2*i/N;for(let j=0;j<16;j++){const a=-1+2*j/16,b=a+2/16;pts.push(new THREE.Vector3(a*S,f(a,t*.6),t*.6*S),new THREE.Vector3(b*S,f(b,t*.6),t*.6*S));pts.push(new THREE.Vector3(t*S,f(t,a*.6),a*.6*S),new THREE.Vector3(t*S,f(t,b*.6),b*.6*S))}}
+  g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.35})));
+  const path=[];let x=.95,z=.5;for(let k=0;k<14;k++){path.push(new THREE.Vector3(x*S,f(x,z)+.08,z*S));const gx=.55*x,gz=.55*3*z;x-=.45*gx;z-=.45*gz}
+  const ball=new THREE.Mesh(new THREE.SphereGeometry(.09,12,10),new THREE.MeshBasicMaterial({color:C.gold}));g.add(ball);
+  const trail=new THREE.Line(new THREE.BufferGeometry(),new THREE.LineBasicMaterial({color:C.gold}));g.add(trail);
+  const arrow=new THREE.ArrowHelper(new THREE.Vector3(1,0,0),new THREE.Vector3(),.4,C.x,.12,.08);g.add(arrow);
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"opt",path,ball,trail,arrow,step:-1};return wrap}
+/* EP.12 홀로그램: 일곱 색 물고기 점 마흔 개가 대각선으로 놓이고, 그중 열 개(시험지)가 위쪽 금색 봉투 상자로 올라가 봉인됐다가 돌아온다 */
+function fishHolo(){const g=new THREE.Group(),r=mulberry(12),dots=[],cols=[0xe0a92a,0x9b6ad6,0x1f8fd6,0x2a9d6f,0xe4572e,0x2bb3e6,0xd0589a];
+  for(let i=0;i<40;i++){const t=r(),k=Math.floor(r()*7),a=[(t-.5)*1.5+(r()-.5)*.25,.3+t*.9+(r()-.5)*.18,(t-.5)*1.1+(r()-.5)*.25],test=i%4===0,b=test?[(r()-.5)*.7,1.75+(r()-.5)*.12,(r()-.5)*.45]:a;
+    const m=new THREE.Mesh(new THREE.SphereGeometry(.055,8,6),new THREE.MeshBasicMaterial({color:cols[k]}));m.position.set(...a);m.userData={a,b,test};g.add(m);dots.push(m)}
+  const box=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(.95,.3,.6)),new THREE.LineBasicMaterial({color:C.gold,transparent:true,opacity:.9}));box.position.set(0,1.75,0);g.add(box);
+  const seal=new THREE.Mesh(new THREE.SphereGeometry(.07,10,8),new THREE.MeshBasicMaterial({color:C.x}));seal.position.set(0,1.75,.31);g.add(seal);
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"fish",dots,box,seal};return wrap}
+/* EP.09 홀로그램: 회색 점 마흔다섯 개가 세 무리로 모이며 색이 켜지고, 외딴 점 셋은 회색으로 남는다 */
+function unsupervisedHolo(){const g=new THREE.Group(),r=mulberry(9),S=.8,dots=[],cs=[[-.6,.7,-.4],[.6,1.2,-.2],[0,.85,.6]],cols=[C.cyan,C.gold,C.z];
+  for(let i=0;i<45;i++){const k=i<42?i%3:-1,c=k<0?null:cs[k],end=k<0?[(r()-.5)*1.8,.4+r()*1.2,(r()-.5)*1.8]:[c[0]+(r()-.5)*.45,c[1]+(r()-.5)*.35,c[2]+(r()-.5)*.45],start=[(r()-.5)*1.8,.4+r()*1.2,(r()-.5)*1.8];
+    const m=new THREE.Mesh(new THREE.SphereGeometry(.06,8,6),new THREE.MeshBasicMaterial({color:C.lock}));m.userData={k,start:k<0?end:start,end};{const a=m.userData.start;m.position.set(a[0]*S,a[1],a[2]*S)}g.add(m);dots.push(m)}
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"unsup",dots,cols,S};return wrap}
+/* EP.10 홀로그램: 작은 격자 안을 점 하나가 헤매다 꿀에 닿을 때마다 화살표가 하나씩 꿀 쪽으로 정렬된다 */
+function rlHolo(){const g=new THREE.Group(),S=.42,n=4,o=-(n-1)/2*S,P=(x,y,z)=>new THREE.Vector3(o+x*S,.35+y*S,o+z*S),arrows=[];
+  for(let x=0;x<n;x++)for(let y=0;y<n;y++)for(let z=0;z<n;z++){const m=new THREE.Mesh(new THREE.SphereGeometry(.025,6,4),new THREE.MeshBasicMaterial({color:C.cyan}));m.position.copy(P(x,y,z));g.add(m)}
+  const honey=new THREE.Mesh(new THREE.SphereGeometry(.09,12,10),new THREE.MeshBasicMaterial({color:C.gold}));honey.position.copy(P(n-1,n-1,n-1));g.add(honey);
+  const path=[[0,0,0],[0,1,0],[1,1,0],[1,1,1],[1,2,1],[2,2,1],[2,2,2],[2,3,2],[3,3,2],[3,3,3]];
+  const wander=[[0,0,0],[1,0,0],[1,0,1],[0,0,1],[0,1,1],[0,1,0],[1,1,0],[2,1,0],[2,1,1],[1,1,1],[1,2,1],[2,2,1],[2,2,2],[2,3,2],[3,3,2],[3,3,3]];
+  path.slice(0,-1).forEach((p,i)=>{const q=path[i+1],d=P(...q).sub(P(...p));const a=new THREE.ArrowHelper(d.clone().normalize(),P(...p),S*.75,C.gold,.09,.06);a.visible=false;g.add(a);arrows.push(a)});
+  const fly=new THREE.Mesh(new THREE.SphereGeometry(.06,10,8),new THREE.MeshBasicMaterial({color:C.x}));g.add(fly);
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"rl",fly,arrows,wander:wander.map(p=>P(...p)),path:path.map(p=>P(...p)),step:-1};return wrap}
+/* EP.11 홀로그램: 빨강·파랑 메일 점 사이에 세운 판정 벽이, 틀린 점이 금색으로 깜빡일 때마다 조금씩 돌아 제자리를 찾는다 */
+function percHolo(){const g=new THREE.Group(),r=mulberry(11),S=.85,dots=[];
+  const base=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(2*S,.02,2*S)),new THREE.LineBasicMaterial({color:C.cyan,transparent:true,opacity:.5}));base.position.y=.4;g.add(base);
+  for(let i=0;i<36;i++){const spam=i%3===0,x=spam?.25+r()*.65:-.9+r()*.85,z=spam?.25+r()*.65:-.9+r()*1.2,m=new THREE.Mesh(new THREE.SphereGeometry(.055,8,6),new THREE.MeshBasicMaterial({color:spam?C.x:C.z}));
+    m.position.set(x*S,.46,z*S);m.userData={spam,col:spam?C.x:C.z};g.add(m);dots.push(m)}
+  const wall=new THREE.Mesh(new THREE.PlaneGeometry(2.1*S,.8),new THREE.MeshBasicMaterial({color:C.cyan,transparent:true,opacity:.35,side:THREE.DoubleSide}));wall.position.y=.8;
+  const edge=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(2.1*S,.8)),new THREE.LineBasicMaterial({color:C.cyan}));wall.add(edge);
+  const piv=new THREE.Group();piv.add(wall);g.add(piv);
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"perceptron",piv,dots,step:-1,a0:-Math.PI*.15,a1:-Math.PI*.75};return wrap}
+/* 새 회차 기본 홀로그램: 점 구름이 천천히 도는 모형 (회차 전용 holo를 만들기 전까지) */
+function orbitHolo(){const g=new THREE.Group(),r=mulberry(11),dots=[];for(let i=0;i<48;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.07,8,6),new THREE.MeshBasicMaterial({color:C.cyan}));
+    const a=r()*Math.PI*2,b=Math.acos(2*r()-1),R0=.75+r()*.25;m.position.set(R0*Math.sin(b)*Math.cos(a),.9+R0*Math.cos(b)*.8,R0*Math.sin(b)*Math.sin(a));g.add(m);dots.push(m)}
+  const wrap=new THREE.Group();wrap.add(g);wrap.userData={kind:"orbit",dots};return wrap}
+/* 아직 쓰지 않은 빈자리: 바닥은 점선 네모, 공중은 점선 기둥 끝의 작은 점 */
+{const used=new Set(STATIONS.map(s=>s.pos.join(",")));const dm=new THREE.LineDashedMaterial({color:0xb7bcc6,dashSize:.25,gapSize:.2});
+ SLOTS.filter(p=>!used.has(p.join(","))).forEach(([x,y,z])=>{const h=1.2,sq=new THREE.BufferGeometry().setFromPoints([[-h,-h],[h,-h],[h,h],[-h,h],[-h,-h]].map(([a,b])=>new THREE.Vector3(x+a,y+.03,z+b)));
+   const l=new THREE.Line(sq,dm);l.computeLineDistances();scene.add(l);
+   if(y>0){const pg=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x,0,z),new THREE.Vector3(x,y,z)]);const pl=new THREE.Line(pg,dm);pl.computeLineDistances();scene.add(pl)}});}
+function mulberry(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+STATIONS.forEach((s,i)=>{const g=new THREE.Group();g.position.set(...s.pos);scene.add(g);s.g=g;
+  const ph=s.pos[1]>0?.3:1.1,geo=new THREE.BoxGeometry(2.4,ph,2.4),ped=new THREE.Mesh(geo,new THREE.MeshLambertMaterial({color:s.open?0xffffff:0xf1f1ee}));ped.position.y=ph/2;outline(geo,ped);g.add(ped);
+  if(s.pos[1]>0){const pg=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0),new THREE.Vector3(0,-s.pos[1],0)]);const pl=new THREE.Line(pg,new THREE.LineDashedMaterial({color:C.ink,dashSize:.3,gapSize:.25}));pl.computeLineDistances();g.add(pl);
+    const sh=new THREE.Mesh(new THREE.CircleGeometry(1.2,32),new THREE.MeshBasicMaterial({color:0x1f2224,transparent:true,opacity:.08}));sh.rotation.x=-Math.PI/2;sh.position.y=-s.pos[1]+.02;g.add(sh)}
+  const top=new THREE.Group();top.position.y=ph;g.add(top);
+  if(s.open){const h=s.holo==="lora"?loraHolo():s.holo==="cnn"?slider():s.holo==="dropout"?lattice():s.holo==="distance"?distHolo():s.holo==="bpe"?bpeHolo():s.holo==="classic"?classicHolo():s.holo==="supervised"?supervisedHolo():s.holo==="optimization"?optHolo():s.holo==="unsupervised"?unsupervisedHolo():s.holo==="rl"?rlHolo():s.holo==="perceptron"?percHolo():s.holo==="fish"?fishHolo():orbitHolo();h.position.y=.6;top.add(h);holos.push(h);
+    const ring=new THREE.Mesh(new THREE.RingGeometry(1.25,1.4,48),new THREE.MeshBasicMaterial({color:C.gold,side:THREE.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.position.y=.02;top.add(ring);s.ring=ring}
+  else{const cg=new THREE.BoxGeometry(2,2,2),cov=new THREE.Mesh(cg,new THREE.MeshLambertMaterial({color:0xeef0f3,transparent:true,opacity:.55}));cov.position.y=1;outline(cg,cov,0x8a919c);top.add(cov);
+    const q=label("?",{size:90,bg:false,col:"#8a919c",scale:.016});q.position.y=1;top.add(q)}
+  const lb=label(`${s.ep}  ${s.title}\n(${s.pos.join(", ")})`,{size:38,scale:.0115,bg:s.open?"#fff4d6":"#ffffff",col:s.open?"#1f2224":"#5f6663"});lb.position.y=ph+(s.open?3.6:2.9);g.add(lb);
+  ped.userData.st=i;picks.push(ped);top.children.forEach(c=>{c.userData.st=i;picks.push(c)});
+});
+
+/* ---------- Haru (billboard) ---------- */
+const loader=new THREE.TextureLoader();const haruMat=new THREE.SpriteMaterial({transparent:true});const haru=new THREE.Sprite(haruMat);haru.center.set(.5,0);scene.add(haru);
+const POSE_TX={};Object.entries(POSES).forEach(([k,u])=>loader.load(u,t=>{POSE_TX[k]=t;if(!haruMat.map&&k==="wave")setPose("wave")}));
+let pose="";function setPose(k){if(!POSE_TX[k]||pose===k)return;pose=k;const t=POSE_TX[k];haruMat.map=t;haruMat.needsUpdate=true;const hgt=3.6;haru.scale.set(hgt*t.image.width/t.image.height,hgt,1)}
+const shadow=new THREE.Mesh(new THREE.CircleGeometry(.7,24),new THREE.MeshBasicMaterial({color:0x1f2224,transparent:true,opacity:.14}));shadow.rotation.x=-Math.PI/2;scene.add(shadow);
+/* 하루의 길: 바닥 실험대를 가까운 순서로 이어 돈다(공개된 실험대 먼저). 실험대를 더하면 길도 저절로 늘어난다 */
+function standPoint(s){const [x,y,z]=s.pos;return new THREE.Vector3(x+1.9,0,z+1.9)}
+const ROUTE=(()=>{const fl=STATIONS.map((s,i)=>i).filter(i=>STATIONS[i].pos[1]===0);const left=fl.filter(i=>STATIONS[i].open).concat(fl.filter(i=>!STATIONS[i].open));
+  const out=[];let cur=new THREE.Vector3(9,0,15);while(left.length){left.sort((a,b)=>standPoint(STATIONS[a]).distanceTo(cur)-standPoint(STATIONS[b]).distanceTo(cur));const i=left.shift();out.push(i);cur=standPoint(STATIONS[i])}return out})();
+const H={p:new THREE.Vector3(9,0,15),target:null,wait:2,route:ROUTE,ri:0,stand:null};
+haru.position.copy(H.p);
+
+/* ---------- UI ---------- */
+const panel=$("#panel"),list=$("#list"),hud=$("#hud");
+list.innerHTML=STATIONS.map((s,i)=>`<button type="button" data-i="${i}" class="${s.open?"":"lock"}">${s.ep} ${s.open?s.title:"🔒"}</button>`).join("");
+list.onclick=e=>{const b=e.target.closest("button");if(b)select(+b.dataset.i)};
+let sel=-1,fly=null;
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function select(i){sel=i;const s=STATIONS[i];[...list.children].forEach((b,j)=>b.classList.toggle("on",j===i));
+  panel.hidden=false;panel.innerHTML=`<div class="say"><img src="${HARU_FACE}" alt="Ассистент Хару"><p>${esc(s.line)}</p></div>\n   <h2>${esc(s.ep)} · ${esc(s.title)}</h2><div class="co">Координаты на столе <b>(x ${s.pos[0]}, y ${s.pos[1]}, z ${s.pos[2]})</b></div>\n   ${s.open?`<p class="d">${esc(s.desc)}</p><div class="stats">${s.stats.map(t=>`<div><b style="color:${t[2]}">${esc(t[0])}</b><span>${esc(t[1])}</span></div>`).join("")}</div>
+   <div class="row"><a class="btn gold" href="${esc(s.url)}" target="_blank" rel="noopener">🔬 실험 들어가기</a><button class="btn" type="button" id="pX">닫기</button></div>`
+   :`<p class="d">아직 공개 전인 실험대예요. 공개되면 이 자리에서 바로 들어갈 수 있어요.</p><div class="row"><button class="btn" type="button" id="pX">닫기</button></div>`}`;
+  $("#pX").onclick=()=>{panel.hidden=true;sel=-1;[...list.children].forEach(b=>b.classList.remove("on"))};
+  const c=new THREE.Vector3(...s.pos).add(new THREE.Vector3(0,s.open?2:1.5,0));fly={t:0,from:{p:cam.position.clone(),t:ctl.target.clone()},to:{p:c.clone().add(new THREE.Vector3(9,5.5,10)),t:c}};
+  H.target=standPoint(s);H.wait=0;H.forced=i;hideHint()}
+$("#bHome").onclick=()=>{fly={t:0,from:{p:cam.position.clone(),t:ctl.target.clone()},to:{p:HOME.pos.clone(),t:HOME.tgt.clone()}}};
+let hintOff=false;function hideHint(){if(hintOff)return;hintOff=true;$("#hint").style.opacity=0}
+ctl.addEventListener("start",hideHint);
+
+/* picking + floor coordinates */
+const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();let down=null,floorPt=null;
+const floorMesh=room.children.find(o=>o.name==="floor");
+function setMouse(e){const r=renderer.domElement.getBoundingClientRect();mouse.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mouse,cam)}
+renderer.domElement.addEventListener("pointerdown",e=>{down=[e.clientX,e.clientY]});
+renderer.domElement.addEventListener("pointermove",e=>{setMouse(e);const h=ray.intersectObject(floorMesh)[0];floorPt=h?h.point:null;const st=ray.intersectObjects(picks,false)[0];renderer.domElement.style.cursor=st?"pointer":"grab"});
+renderer.domElement.addEventListener("pointerup",e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;setMouse(e);const h=ray.intersectObjects(picks,false)[0];if(h)select(h.object.userData.st);
+  else{const f=ray.intersectObject(floorMesh)[0];if(f){H.target=new THREE.Vector3(Math.max(.8,Math.min(ROOM.w-.8,f.point.x)),0,Math.max(.8,Math.min(ROOM.d-.8,f.point.z)));H.wait=0;H.forced=-1}}});
+
+/* ---------- guide video ---------- */
+const guide=$("#guide"),vid=$("#gVid");
+function openGuide(){guide.hidden=false;vid.currentTime=0;vid.play().catch(()=>{});$("#gGo").focus()}
+function closeGuide(){guide.hidden=true;vid.pause();try{localStorage.setItem("haru3d_seen","1")}catch(e){}}
+vid.addEventListener("timeupdate",()=>{$("#gBar").style.width=(vid.currentTime/(vid.duration||1)*100)+"%"});
+vid.addEventListener("ended",()=>{$("#gGo").focus()});
+$("#gGo").onclick=closeGuide;$("#gAgain").onclick=()=>{vid.currentTime=0;vid.play().catch(()=>{})};$("#bGuide").onclick=openGuide;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!guide.hidden)closeGuide();else if(!panel.hidden)$("#pX").click()}});
+let seen=false;try{seen=localStorage.getItem("haru3d_seen")==="1"}catch(e){}
+if(!seen||location.hash==="#guide")openGuide();
+
+/* ---------- loop ---------- */
+function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<700?62:48;cam.updateProjectionMatrix()}
+addEventListener("resize",resize);resize();
+const clock=new THREE.Clock(),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;let T=0;
+function tick(){const dt=Math.min(.05,clock.getDelta());T+=dt;
+  if(fly){fly.t=Math.min(1,fly.t+dt*1.4);const k=fly.t<.5?2*fly.t*fly.t:1-Math.pow(-2*fly.t+2,2)/2;cam.position.lerpVectors(fly.from.p,fly.to.p,k);ctl.target.lerpVectors(fly.from.t,fly.to.t,k);if(fly.t>=1)fly=null}
+  ctl.update();
+  // holograms: dropout flicker (a new half every step)
+  holos.forEach(h=>{const u=h.userData;if(u.kind==="orbit"){h.rotation.y=reduce?.6:T*.3;return}
+    if(u.kind==="classic"){h.rotation.y=reduce?.6:Math.sin(T*.35)*.7;const per=reduce?3:1.6,st=Math.floor(T/per)%6,ph=Math.min(1,(T%per)/(per*.45)),e=ph*ph*(3-2*ph);
+      u.rows.forEach((row,r)=>row.forEach(b=>{const t=r<st?1:r===st?e:0;b.position.x=b.userData.x0+(b.userData.x1-b.userData.x0)*t;b.material.color.setHex(r===st?C.gold:C.cyan)}));return}
+    if(u.kind==="rl"){h.rotation.y=reduce?.6:T*.25;const W_=u.wander.length,L=u.path.length,cyc=W_+L+4,st=Math.floor(T*(reduce?.8:2.4))%cyc;if(st!==u.step){u.step=st;
+      if(st<W_){u.fly.position.copy(u.wander[st]);u.arrows.forEach(a=>a.visible=false)}else{const k=Math.min(L-1,st-W_);u.fly.position.copy(u.path[k]);u.arrows.forEach((a,i)=>a.visible=i<k)}}return}
+    if(u.kind==="perceptron"){h.rotation.y=reduce?.6:Math.sin(T*.3)*.6;const N=7,per=reduce?2.4:1.1,cyc=N+3,st=Math.floor(T/per)%cyc,k=Math.min(st,N),ph=Math.min(1,(T%per)/(per*.6)),e=ph*ph*(3-2*ph);
+      const ang=t=>u.a0+(u.a1-u.a0)*t;u.piv.rotation.y=st>=N?u.a1:ang((k+(st<N?e:0))/N)-(st<N?0:0);u.piv.position.set(Math.sin(u.piv.rotation.y)*0,0,0);
+      if(st!==u.step){u.step=st;u.dots.forEach(d=>d.material.color.setHex(d.userData.col));if(st<N){const d=u.dots[(st*5+1)%u.dots.length];d.material.color.setHex(C.gold)}}return}
+    if(u.kind==="fish"){h.rotation.y=reduce?.6:T*.28;const per=reduce?9:6,ph=(T%per)/per,t=ph<.2?0:ph<.45?(ph-.2)/.25:ph<.85?1:1-(ph-.85)/.15,e=t*t*(3-2*t);
+      u.dots.forEach(m=>{const a=m.userData.a,b=m.userData.b;m.position.set(a[0]+(b[0]-a[0])*e,a[1]+(b[1]-a[1])*e,a[2]+(b[2]-a[2])*e)});u.seal.scale.setScalar(e>.9?1:.001);u.box.material.opacity=.35+.6*e;return}
+    if(u.kind==="unsup"){h.rotation.y=reduce?.6:T*.3;const per=reduce?8:5,ph=(T%per)/per,t=ph<.15?0:ph<.55?(ph-.15)/.4:ph<.9?1:1-(ph-.9)/.1,e=t*t*(3-2*t);
+      u.dots.forEach(m=>{const a=m.userData.start,b=m.userData.end;m.position.set((a[0]+(b[0]-a[0])*e)*u.S,a[1]+(b[1]-a[1])*e,(a[2]+(b[2]-a[2])*e)*u.S);m.material.color.setHex(m.userData.k>=0&&e>.6?u.cols[m.userData.k]:C.lock)});return}
+    if(u.kind==="supervised"){h.rotation.y=reduce?.6:T*.3;u.plane.material.opacity=reduce?.7:.15+.6*(.5+.5*Math.sin(T*1.3));return}
+    if(u.kind==="opt"){h.rotation.y=reduce?.6:T*.25;const L=u.path.length,st=Math.floor(T*(reduce?.6:1.8))%(L+3),k=Math.min(st,L-1);if(st!==u.step){u.step=st;
+      u.ball.position.copy(u.path[k]);u.trail.geometry.dispose();u.trail.geometry=new THREE.BufferGeometry().setFromPoints(u.path.slice(0,k+1));
+      if(k<L-1){const d=u.path[k+1].clone().sub(u.path[k]);u.arrow.visible=true;u.arrow.position.copy(u.path[k]);u.arrow.setDirection(d.clone().normalize());u.arrow.setLength(Math.max(.18,d.length()),.1,.07)}else u.arrow.visible=false}return}
+    if(u.kind==="bpe"){h.rotation.y=reduce?.6:Math.sin(T*.4)*.6;const st=Math.floor(T/(reduce?3:1.4))%BPE_ST.length;if(st!==u.step){u.step=st;bpeStage(u,st)}return}
+    if(u.kind==="distance"){h.rotation.y=reduce?.6:T*.3;const st=Math.floor(T/(reduce?3:1.5))%3;if(st!==u.step){u.step=st;u.paths.forEach((l,i)=>l.material.opacity=i===st?1:.2)}
+      const ph=(T*(reduce?.05:.12))%1,p=ph<.5?1+7*(ph*2)**2:8-7*((ph-.5)*2)**2,q=Math.round(p*10)/10;if(q!==u.p){u.p=q;u.ball.geometry.dispose();u.ball.geometry=new THREE.BufferGeometry().setFromPoints(supBall(q))}return}if(u.kind==="cnn"){h.rotation.y=reduce?.6:T*.25;const st=Math.floor(T*(reduce?1:2.2))%16;if(st!==u.step){u.step=st;const r=Math.floor(st/4),q=st%4,sp=u.sp;
+       u.frame.position.set((q+1)*sp,.02,(r+1)*sp);u.dots.forEach((d,i)=>{const dr=Math.floor(i/u.n),dc=i%u.n,inW=Math.abs(dr-r-1)<=1&&Math.abs(dc-q-1)<=1;d.scale.setScalar(inW?1.35:1)});
+       u.outs.forEach((o,i)=>{o.material.color.setHex(i===st?C.gold:i<st?C.cyan:0xc3cbd7)});
+       const tip=new THREE.Vector3((q+1)*sp,u.cy,(r+1)*sp),cn=[[q,r],[q+2,r],[q+2,r+2],[q,r+2]].map(([x,z])=>new THREE.Vector3(x*sp,0,z*sp));u.rays.geometry.dispose();u.rays.geometry=new THREE.BufferGeometry().setFromPoints(cn.flatMap(p=>[p,tip]))}return}
+    if(u.kind==="lora"){h.rotation.y=reduce?.6:T*.35;const want=Math.floor(T/(reduce?4:2))%2===0?1:0;u.on+=(want-u.on)*Math.min(1,dt*4);
+      const P=u.lines.geometry.attributes.position.array;let k=0;const y=(i,j)=>.9+u.S[i*u.K+j].userData.h*u.on;u.S.forEach(d=>{const t=d.userData;d.position.set(t.j*u.sp,y(t.i,t.j),t.i*u.sp);d.material.opacity=.15+.85*u.on});
+      for(let i=0;i<u.R;i++)for(let j=0;j<u.K;j++){if(j<u.K-1){P.set([j*u.sp,y(i,j),i*u.sp,(j+1)*u.sp,y(i,j+1),i*u.sp],k);k+=6}if(i<u.R-1){P.set([j*u.sp,y(i,j),i*u.sp,j*u.sp,y(i+1,j),(i+1)*u.sp],k);k+=6}}
+      u.lines.geometry.attributes.position.needsUpdate=true;u.lines.material.opacity=.1+.5*u.on;return}
+    const step=Math.floor(T*1.6);h.rotation.y=reduce?.6:T*.35;if(step!==u.step){u.step=step;const r=mulberry(step*31+5),off=u.N.map((_,i)=>u.N.length-i>16&&i>=16&&r()<.5);
+     u.dots.forEach((d,i)=>{d.material.color.setHex(off[i]?0xc3cbd7:C.cyan);d.scale.setScalar(off[i]?.7:1)});
+     const pts=u.E.filter(([a,b])=>!off[a]&&!off[b]).flatMap(([a,b])=>[u.N[a],u.N[b]]);u.lines.geometry.dispose();u.lines.geometry=new THREE.BufferGeometry().setFromPoints(pts)}});
+  STATIONS.forEach(s=>{if(s.ring)s.ring.material.opacity=.6+.4*Math.sin(T*3)});
+  // Haru walks the route, stops to experiment
+  if(!H.target){H.wait-=dt;if(H.wait<=0){const s=STATIONS[H.route[H.ri++%H.route.length]];H.target=standPoint(s);H.forced=-1}}
+  else{const d=H.target.clone().sub(H.p);d.y=0;const L=d.length();if(L<.05){H.target=null;H.wait=4+Math.random()*3;const at=STATIONS.findIndex(s=>standPoint(s).distanceTo(H.p)<.3);setPose(at>=0?(STATIONS[at].open?(Math.random()<.5?"type":"present"):"think"):"check")}
+    else{H.p.add(d.multiplyScalar(Math.min(1,(reduce?6:3.2)*dt/L)));setPose("wave")}}
+  haru.position.set(H.p.x,(H.target&&!reduce?Math.abs(Math.sin(T*9))*.12:0),H.p.z);shadow.position.set(H.p.x,.02,H.p.z);
+  hud.innerHTML=`Хару <span class="x">x <b>${H.p.x.toFixed(1)}</b></span> <span class="y">y <b>0.0</b></span> <span class="z">z <b>${H.p.z.toFixed(1)}</b></span>`+(floorPt?`<br>Пол <span class="x">x <b>${floorPt.x.toFixed(1)}</b></span> <span class="z">z <b>${floorPt.z.toFixed(1)}</b></span>`:"");
+  renderer.render(scene,cam);requestAnimationFrame(tick)}
+tick();
+}
+</script>
+</body>
+</html>
