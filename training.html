@@ -101,7 +101,7 @@ function show(scroll){roster();var D=window.SPX_DATA,c=D?D.chars[who]:null;
  document.getElementById("heroName").textContent=c?SPX.pick(c.name,lang):who;
  document.getElementById("heroRole").textContent=c?SPX.pick(c.role,lang):"";
  document.getElementById("heroLine").textContent=t(LINE[who]);
- var nt=document.getElementById("heroNote");nt.hidden=!(who==="fruitfly"||who==="jupanbot");nt.textContent=t(T.note);
+ var nt=document.getElementById("heroNote");nt.hidden=true;
  if(!window.SPX){document.getElementById("moves").textContent=t(T.fail);return}
  api=SPX.mount(document.getElementById("moves"),{base:SPX_BASE,lang:lang,who:who,chips:false,heading:false});
  if(scroll)document.getElementById("hero").scrollIntoView({behavior:"smooth",block:"start"})}
