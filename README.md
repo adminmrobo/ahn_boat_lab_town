@@ -10,7 +10,7 @@
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — 업데이트 방법
+# AHNBOAT Lab — 업데이트 방법
 
 ## 2026-11-11 개편 요약
 - **분위기**: 홈페이지(ahnboat.xyz)와 같은 하얀 툰(흰 종이 · 검은 외곽선 · 딱딱한 그림자)으로 바꿨다. 지하 1층 서버실만 예전 픽셀 밤 분위기를 유지한다.
@@ -142,7 +142,7 @@ GitHub에서 `research.json`을 열고 연필(편집) 아이콘을 누른 뒤, �
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -274,7 +274,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -406,7 +406,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -538,7 +538,7 @@ GitHubで `research.json` を開き、鉛筆(編集)アイコンを押してか�
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -670,7 +670,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -802,7 +802,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -940,7 +940,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -1072,7 +1072,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -1204,7 +1204,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -1336,7 +1336,7 @@ The 10 racks in the server room are named in the **category order** from the CSV
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -1468,7 +1468,7 @@ The 10 racks in the server room are named in the **category order** from the CSV
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -1600,7 +1600,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -1732,7 +1732,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -1870,7 +1870,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -2002,7 +2002,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -2134,7 +2134,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -2266,7 +2266,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -2398,7 +2398,7 @@ GitHubで `research.json` を開き、鉛筆(編集)アイコンを押してか�
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -2530,7 +2530,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -2662,7 +2662,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -2800,7 +2800,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -2932,7 +2932,7 @@ GitHubで `research.json` を開き、鉛筆(編集)アイコンを押してか�
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -3064,7 +3064,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -3196,7 +3196,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -3328,7 +3328,7 @@ GitHubで `research.json` を開き、鉛筆(編集)アイコンを押してか�
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -3460,7 +3460,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -3592,7 +3592,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -3730,7 +3730,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -3862,7 +3862,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -3994,7 +3994,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -4126,7 +4126,7 @@ Serverxonadagi 10 ta racka CSVdagi **kategoriya tartibida** nom beriladi, bir xi
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -4258,7 +4258,7 @@ Serverxonadagi 10 ta racka CSVdagi **kategoriya tartibida** nom beriladi, bir xi
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -4390,7 +4390,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -4522,7 +4522,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -4660,7 +4660,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -4792,7 +4792,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -4924,7 +4924,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -5056,7 +5056,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -5188,7 +5188,7 @@ GitHubで `research.json` を開き、鉛筆(編集)アイコンを押してか�
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -5320,7 +5320,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -5452,7 +5452,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -5590,7 +5590,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="ko"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
@@ -5722,7 +5722,7 @@ Nếu đổi hình trong kho biểu cảm, chỉ cần thay `assets/expr/{nhân 
 
 <a id="en"></a>
 
-# Ahn-boat Lab Town — how to update
+# AHNBOAT Lab — how to update
 
 ## Summary of the 2026-11-11 revamp
 - **Mood**: Switched to the same white toon style as the homepage (ahnboat.xyz) — white paper, black outlines, hard shadows. Only the B1 server room keeps the old pixel night mood.
@@ -5854,7 +5854,7 @@ To change the artwork in the expression repository, replace `assets/expr/{charac
 
 <a id="zh"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改版摘要
 - **氛围**：改为与主页（ahnboat.xyz）相同的白色漫画风（白纸 · 黑色轮廓 · 硬阴影）。只有地下一层服务器室保留以前的像素夜晚氛围。
@@ -5986,7 +5986,7 @@ Các giá đỡ máy chủ (10 giá) được đặt tên theo **thứ tự danh
 
 <a id="ja"></a>
 
-# Ahn-boat Lab Town — 更新方法
+# AHNBOAT Lab — 更新方法
 
 ## 2026-11-11 改編の概要
 - **雰囲気**: ホームページ(ahnboat.xyz)と同じ白いトゥーン（白い紙・黒い輪郭・硬い影）に変えた。地下1階のサーバールームだけ、以前のピクセルの夜の雰囲気を残している。
@@ -6118,7 +6118,7 @@ Các giá đỡ máy chủ (10 giá) được đặt tên theo **thứ tự danh
 
 <a id="uz"></a>
 
-# Ahn-boat Lab Town — yangilash usuli
+# AHNBOAT Lab — yangilash usuli
 
 ## 2026-11-11 qayta tuzilishi xulosasi
 - **Muhit**: uy sahifasi (ahnboat.xyz) bilan bir xil oq komiks uslubi (oq qogʻoz · qora kontur · qattiq soya) ga oʻtkazildi. Faqat B1 server xonasi eski piksel tungi muhitini saqlaydi.
@@ -6250,7 +6250,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="ru"></a>
 
-# Ahn-boat Lab Town — как обновлять
+# AHNBOAT Lab — как обновлять
 
 ## Сводка переделки от 2026-11-11
 - **Атмосфера**: переведено в белый комикс как на главной странице ahnboat.xyz (белая бумага · чёрный контур · резкие тени). Только серверная на цокольном 1 этаже сохраняет старую пиксельную ночную атмосферу.
@@ -6382,7 +6382,7 @@ Ifodalar omboridagi rasmni almashtirish uchun `assets/expr/{personaj}_{E raqami}
 
 <a id="vi"></a>
 
-# Ahn-boat Lab Town — Cách cập nhật
+# AHNBOAT Lab — Cách cập nhật
 
 ## Tóm tắt cải tổ ngày 2026-11-11
 - **Không khí**: Đã đổi sang phong cách truyện tranh trắng (giấy trắng · viền đen · bóng đổ cứng) giống trang chủ ahnboat.xyz. Chỉ phòng máy chủ tầng hầm B1 giữ không khí đêm pixel cũ.
