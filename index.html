@@ -310,7 +310,7 @@ footer{border-top:2px solid var(--ink)}
 @media (max-width:1060px){ .stage{grid-template-columns:1fr} .info{max-height:none} }
 @media (max-width:899px){ .dlg{background:#fff} }
 @media (max-width:640px){ .ctrl{background:#fff;border-top:2px solid var(--ink)} }
-</style>
+.console[hidden],.nbtn[hidden]{display:none!important}</style>
 
 <div class="wrap">
   <div class="top">
@@ -637,10 +637,16 @@ Object.assign(UI,{
   srv_err:L6("서버실 데이터를 읽지 못해 내장된 예시를 보여준다.","Couldn't read the server-room data; showing the built-in sample.","无法读取服务器机房数据，显示内置示例。","サーバールームのデータを読めなかったため、内蔵の例を表示している。","Server xonasi ma'lumotlari o'qilmadi, ichki namuna ko'rsatilmoqda.","Не удалось прочитать данные серверной, показан встроенный пример."),
   portal_sign:L6("이세계 던전","Otherworld Dungeon","异世界地下城","異世界ダンジョン","Boshqa dunyo zindoni","Подземелье иного мира"),
   portal_h:L6("이세계 던전 입구","Otherworld Dungeon entrance","异世界地下城入口","異世界ダンジョン入口","Boshqa dunyo zindoni kirish joyi","Вход в Подземелье иного мира"),
+  portal_open:L6("차원 게이트가 열렸다. 연구실 식구들이 실험 사고로 넘어간 그 세계 — 테크노마기아. 세 길드를 돌며 12마리 보스를 넘고, 스스로 배우는 마법 기계를 완성하면 다시 이 문으로 돌아온다.","The dimensional gate is open. Beyond it lies Technomagia, the world the lab family fell into after the accident. Cross three guilds and twelve bosses, finish the self-learning magic machine, and come back through this gate.","次元之门已开启。门后是研究室成员因实验事故穿越而去的世界——Technomagia。走过三大公会、战胜12只首领，完成会自我学习的魔法机器，就能从这扇门回来。","次元ゲートが開いた。その先は、研究室の仲間が実験事故で飛ばされた世界――テクノマギア。三つのギルドを巡り12体のボスを越え、自ら学ぶ魔法機械を完成させれば、この門から戻ってこられる。","O'lchovlar darvozasi ochildi. Uning ortida laboratoriya jamoasi tajriba avariyasi tufayli tushib qolgan dunyo — Texnomagiya. Uch gildiya va 12 boshliqdan o'tib, o'zi o'rganadigan sehrli mashinani yakunlasangiz, shu darvoza orqali qaytasiz.","Пространственные врата открыты. За ними — Техномагия, мир, куда команда лаборатории попала после аварии. Пройдите три гильдии и двенадцать боссов, завершите самообучающуюся магическую машину — и вернитесь через эти врата."),
+  portal_go:L6("🌀 테크노마기아로 전이하기","🌀 Transfer to Technomagia","🌀 传送到 Technomagia","🌀 テクノマギアへ転移する","🌀 Texnomagiyaga o'tish","🌀 Перейти в Техномагию"),
+  portal_log:L6("📖 모험 일지","📖 Adventure log","📖 冒险日志","📖 冒険日誌","📖 Sarguzasht kundaligi","📖 Журнал приключений"),
+  portal_note:L6("12장 91개 방 · 한국어","12 chapters · 91 rooms · Korean only","12章 91个房间 · 仅韩语","12章91部屋・韓国語のみ","12 bob · 91 xona · faqat koreyscha","12 глав · 91 комната · только на корейском"),
+  portal_open_h:L6("차원 게이트 개방","Gate open","次元之门开启","ゲート開放","Darvoza ochiq","Врата открыты"),
   portal_msg:L6("접근 불가. 차원 게이트가 봉인되어 있다.","Access denied. The dimensional gate is sealed.","无法进入。次元之门已被封印。","アクセス不可。次元ゲートは封印されている。","Kirish mumkin emas. O'lchovlar darvozasi muhrlangan.","Доступ закрыт. Пространственные врата запечатаны."),
   denied:L6("접근 불가","Access denied","无法进入","アクセス不可","Kirish mumkin emas","Доступ закрыт"),
   con_f1:L6("실험은 1층 연구실에서만 할 수 있다. 엘리베이터로 올라가라.","Experiments only run in the 1F lab. Take the elevator up.","实验只能在 1 楼研究室进行。请乘电梯上去。","実験は1階の研究室でしかできない。エレベーターで上がれ。","Tajribalar faqat 1-qavatdagi laboratoriyada. Lift bilan chiqing.","Эксперименты проводятся только в лаборатории на 1-м этаже. Поднимитесь на лифте.")
 });
+const TECHNO_URL="https://adminmrobo.github.io/technomagia_chronicles/";
 const FLOORS=[
   {id:"RF",code:"RF",name:L6("옥상","Rooftop","屋顶","屋上","Tom","Крыша")},
   {id:"F3",code:"3F",name:L6("3층 · 추가수련실","3rd floor · Extra Training Room","3楼 · 追加修炼室","3階・追加修練室","3-qavat · Qo'shimcha mashq xonasi","3-й этаж · Доп. тренировочный зал"),open:true,page:"training.html"},
@@ -649,10 +655,10 @@ const FLOORS=[
   {id:"B1",code:"B1",name:L6("지하 1층 · 서버실","Basement 1 · Server room","地下1层 · 服务器机房","地下1階・サーバールーム","Yerto'la 1 · Server xonasi","Подвал 1 · Серверная"),open:true},
   {id:"B2",code:"B2",name:L6("지하 2층","Basement 2","地下2层","地下2階","Yerto'la 2","Подвал 2")},
   {id:"B3",code:"B3",name:L6("지하 3층","Basement 3","地下3层","地下3階","Yerto'la 3","Подвал 3")},
-  {id:"B4",code:"B4",name:L6("지하 4층","Basement 4","地下4层","地下4階","Yerto'la 4","Подвал 4")}
+  {id:"B4",code:"B4",name:L6("지하 4층 · 이세계 던전","Basement 4 · Otherworld Dungeon","地下4层 · 异世界地下城","地下4階・異世界ダンジョン","Yerto'la 4 · Boshqa dunyo zindoni","Подвал 4 · Подземелье иного мира"),open:true,page:"https://adminmrobo.github.io/technomagia_chronicles/"}
 ];
 TALK.doc.splice(5,0,["doc_data",L6("엘리베이터를 타면 지하 1층 서버실로 내려갈 수 있습니다. 그동안의 결과물이 모두 그곳에 있습니다.","Take the elevator down to the B1 server room. Every result we've produced is stored there.","乘电梯可以下到地下1层的服务器机房，至今所有成果都在那里。","エレベーターで地下1階のサーバールームへ行けます。これまでの成果物はすべてそこにあります。","Lift bilan yerto'la 1-qavatdagi server xonasiga tushishingiz mumkin. Barcha natijalar o'sha yerda.","На лифте можно спуститься в серверную на подвальном этаже. Там хранятся все наши результаты.")]);
-TALK.robo.splice(4,0,["robo_lock",L6("이세계 던전 입구는 봉인 중입니다. 박사님 허가 없이는 접근 불가입니다.","The Otherworld Dungeon gate is sealed. No access without the Doctor's permission.","异世界地下城入口已封印。没有博士的许可无法进入。","異世界ダンジョンの入口は封印中です。博士の許可なしでは立ち入れません。","Boshqa dunyo zindoni darvozasi muhrlangan. Doktorning ruxsatisiz kirish mumkin emas.","Врата Подземелья иного мира запечатаны. Без разрешения Доктора вход закрыт.")]);
+TALK.robo.splice(4,0,["robo_lock",L6("이세계 던전 게이트 개방 확인. 지하 1층 서버실 안쪽, 또는 엘리베이터 지하 4층. 보고 끝.","Otherworld Dungeon gate confirmed open. Back of the B1 server room, or elevator to B4. Report complete.","确认异世界地下城之门已开启。在地下1层服务器机房深处，或乘电梯到地下4层。报告完毕。","異世界ダンジョンのゲート開放を確認。地下1階サーバールームの奥、またはエレベーターで地下4階へ。報告終わり。","Boshqa dunyo zindoni darvozasi ochiq. Yerto'la 1 server xonasining ichkarisida yoki lift bilan yerto'la 4. Hisobot tugadi.","Врата Подземелья иного мира открыты. В глубине серверной B1 или на лифте до B4. Доклад окончен.")]);
 Object.assign(UI,{
   ost_on:L6("♪ OST 켜기","♪ Play OST","♪ 播放 OST","♪ OSTを再生","♪ OST yoqish","♪ Включить OST"),
   ost_off:L6("♪ OST 끄기","♪ Stop OST","♪ 关闭 OST","♪ OSTを停止","♪ OST o'chirish","♪ Выключить OST"),
@@ -998,7 +1004,7 @@ const SCENES={
     spots:[
       {id:"elev",x:180,y:236,lab:()=>T("sign_elev"),r:[110,40,250,200],sign:()=>"🛗 "+T("sign_elev"),sx:180,sy:50,hot:true},
       {id:"core",x:700,y:592,lab:()=>T("core_sign"),r:[630,380,770,550],sign:()=>T("core_sign"),sx:700,sy:392},
-      {id:"portal",x:1160,y:258,lab:()=>T("portal_sign"),r:[1050,20,1270,240],sign:()=>"⛔ "+T("portal_sign"),sx:1160,sy:26,hot:true}
+      {id:"portal",x:1160,y:258,lab:()=>T("portal_sign"),r:[1050,20,1270,240],sign:()=>"🌀 "+T("portal_sign"),sx:1160,sy:26,hot:true}
     ].concat(RACKS.map(r=>({id:"rack"+r.i,rack:r.i,x:r.x,y:r.y+44,lab:()=>rackName(r.i),r:[r.x-40,r.y-160,r.x+40,r.y+8]})))
   }),
   B2:mkScene({id:"B2",w:1120,h:720,cs:.8,toon:true,
@@ -1831,7 +1837,7 @@ function inspect(s){
   closeDlg();
   if(s.id==="elev"){ openElev(); return; }
   if(s.id==="exit"){ setInfo(`<span class="meta">${esc(T("sign_exit"))}</span><h3>${esc(T("door_h"))}</h3><div class="links"><a class="btn" href="https://ahnboat.xyz/">${esc(T("door_main"))}</a><a class="btn" href="https://ahnboat.xyz/articlestudy/" target="_blank" rel="noopener">Article &amp; Study</a></div>`,{spot:s.id}); return; }
-  if(s.id==="portal"){ emote(playerKey,"E20",3); toast("⛔ "+T("denied"),"bad"); setInfo(`<span class="badge b-alarm">⛔ ${esc(T("denied"))}</span><h3>${esc(T("portal_h"))}</h3><div class="row">${pimg("fly_panic")}<div class="meta" style="flex:1;min-width:0">${esc(T("portal_msg"))}</div></div>`,{spot:s.id}); return; }
+  if(s.id==="portal"){ toast("🌀 "+T("portal_open_h")); setInfo(`<span class="badge b-doing">🌀 ${esc(T("portal_open_h"))}</span><h3>${esc(T("portal_h"))}</h3><div class="row">${pimg("fly_idea")}<div class="meta" style="flex:1;min-width:0">${esc(T("portal_open"))}<br><small>${esc(T("portal_note"))}</small></div></div><div class="links"><a class="btn" href="${TECHNO_URL}">${esc(T("portal_go"))}</a><a class="btn" href="${TECHNO_URL}journal.html">${esc(T("portal_log"))}</a></div>`,{spot:s.id}); return; }
   if(s.id==="core"){ coreInfo(); return; }
   if(s.id==="xs"){ xsInfo(); return; }
   if(s.id==="ring"){ gymInfo(); return; }
@@ -2164,7 +2170,13 @@ const GUARD_BASE="https://adminmrobo.github.io/ahnboat_server_room_guards/";
 const GUARDS=["haru","sia","moa"];
 let guardOn=false, guardIdx=(()=>{ try{ return (+localStorage.getItem("b1_guard_idx")||0)%GUARDS.length; }catch(e){ return 0; } })();
 /* one guard on duty per visit — rotates Haru → Sia → Moa each time you enter B1 */
+function syncConsole(){
+  /* 실험 콘솔은 1층 연구실에서만 보인다(실험은 1층에서만 할 수 있다) */
+  const f1=!SC||SC.id==="F1", con=document.getElementById("console"), nav=document.querySelector('a.nbtn[href="#console"]');
+  if(con) con.hidden=!f1; if(nav) nav.hidden=!f1;
+}
 function syncGuards(){
+  syncConsole();
   const el=document.getElementById("b1g"); if(!el) return;
   const on=!!(SC&&SC.id==="B1");
   if(on&&!guardOn){
