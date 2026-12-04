@@ -248,6 +248,7 @@ h1{font-size:clamp(28px,4.4vw,42px)}
 .nbtn.hl{background:#fff4d6;color:var(--ink);border-color:var(--ink)}
 .nbtn.tour{background:#e3f4ea}
 .nbtn.gym{background:#fde6ee}
+.nbtn.lab3{background:#e3f4ea}
 .nbtn.srv{background:#2a1b10;color:#f2a33a;border-color:#2a1b10}
 .nbtn.srv:hover{border-color:#2a1b10;color:#ffd59a}
 .ost .nbtn[aria-pressed="true"],.pick[aria-pressed="true"]{background:#1f2224;color:#fff;border-color:var(--ink)}
@@ -341,6 +342,7 @@ footer{border-top:2px solid var(--ink)}
       <button class="nbtn hl" id="goElev"><span data-i18n="el_btn"></span></button>
       <button class="nbtn tour" id="goTour"><img src="assets/pose/sia_wave.webp" alt=""><span data-i18n="tour_btn"></span></button>
       <button class="nbtn gym" id="goGym"><span data-i18n="gym_btn"></span></button>
+      <button class="nbtn lab3" id="goLab3"><img src="assets/pose/moa_wave.webp" alt=""><span data-i18n="b3_btn"></span></button>
       <a class="nbtn" href="#console"><span data-i18n="nav_con"></span></a>
       <button class="nbtn" id="tgNav"><span data-i18n="tg_btn"></span> <span class="soon" id="tgSoon" data-i18n="tg_soon"></span></button>
       <button class="nbtn srv" id="goGuard"><img src="assets/pose/asst_wave.webp" alt=""><span data-i18n="guard_btn"></span></button>
@@ -736,12 +738,12 @@ Object.assign(EVENTS.find(e=>e.id==="e3"),{x:800,y:190}); Object.assign(EVENTS.f
 Object.assign(EVENTS.find(e=>e.id==="e5"),{x:1040,y:390}); Object.assign(EVENTS.find(e=>e.id==="e6"),{x:560,y:420});
 
 Object.assign(UI,{
-  lead:L6("하얀 연구소에 온 걸 환영한다. 오늘은 인턴 <b>시아</b>와 <b>모아</b>가 안내를 맡았다. 걸어 다니며 식구들을 <b>눌러서</b> 말을 걸고, 아래 <b>실험 콘솔</b>에서 실험을 일으켜 봐라. 지하 2층 체력단련실에서는 <b>필살기 대회</b>가 열린다.",
-    "Welcome to the white lab. Today interns <b>Sia</b> and <b>Moa</b> are your guides. Walk around, <b>tap</b> the crew to talk, and start experiments from the <b>console</b> below. Down in the B2 gym, a <b>special-move tournament</b> is on.",
-    "欢迎来到白色研究所。今天由实习生 <b>Sia</b> 和 <b>Moa</b> 负责导览。四处走走，<b>点一下</b>成员和他们聊聊，也可以在下方的<b>实验控制台</b>发起实验。地下2层的体能训练室正在举办<b>必杀技大赛</b>。",
-    "白い研究所へようこそ。今日はインターンの<b>シア</b>と<b>モア</b>が案内役だ。歩き回ってメンバーを<b>タップ</b>して話しかけ、下の<b>実験コンソール</b>から実験を起こしてみろ。地下2階のトレーニング室では<b>必殺技大会</b>が開かれている。",
-    "Oq laboratoriyaga xush kelibsiz. Bugun sizga amaliyotchilar <b>Sia</b> va <b>Moa</b> yo'l ko'rsatadi. Aylanib chiqing, a'zolarni <b>bosib</b> gaplashing va pastdagi <b>tajriba pultidan</b> tajriba boshlang. B2 sport zalida <b>maxsus zarbalar turniri</b> bo'lyapti.",
-    "Добро пожаловать в белую лабораторию. Сегодня вас ведут стажёры <b>Сия</b> и <b>Моа</b>. Гуляйте, <b>нажимайте</b> на участников, чтобы поговорить, и запускайте эксперименты с <b>пульта</b> ниже. А в спортзале на B2 идёт <b>турнир суперприёмов</b>."),
+  lead:L6("하얀 연구소에 온 걸 환영한다. 오늘은 인턴 <b>시아</b>와 <b>모아</b>가 안내를 맡았다. 걸어 다니며 식구들을 <b>눌러서</b> 말을 걸고, 아래 <b>실험 콘솔</b>에서 실험을 일으켜 봐라. 지하 2층 체력단련실에서는 <b>필살기 대회</b>가 열리고, 지하 3층 <b>데이터 실습실</b>에서는 실습 카드로 진짜 데이터를 다뤄 볼 수 있다.",
+    "Welcome to the white lab. Today interns <b>Sia</b> and <b>Moa</b> are your guides. Walk around, <b>tap</b> the crew to talk, and start experiments from the <b>console</b> below. Down in the B2 gym, a <b>special-move tournament</b> is on, and in the B3 <b>data practice room</b> you can work with real data using practice cards.",
+    "欢迎来到白色研究所。今天由实习生 <b>Sia</b> 和 <b>Moa</b> 负责导览。四处走走，<b>点一下</b>成员和他们聊聊，也可以在下方的<b>实验控制台</b>发起实验。地下2层的体能训练室正在举办<b>必杀技大赛</b>，地下3层的<b>数据实践室</b>可以用实践卡处理真实数据。",
+    "白い研究所へようこそ。今日はインターンの<b>シア</b>と<b>モア</b>が案内役だ。歩き回ってメンバーを<b>タップ</b>して話しかけ、下の<b>実験コンソール</b>から実験を起こしてみろ。地下2階のトレーニング室では<b>必殺技大会</b>が開かれ、地下3階の<b>データ実習室</b>では実習カードで本物のデータを扱える。",
+    "Oq laboratoriyaga xush kelibsiz. Bugun sizga amaliyotchilar <b>Sia</b> va <b>Moa</b> yo'l ko'rsatadi. Aylanib chiqing, a'zolarni <b>bosib</b> gaplashing va pastdagi <b>tajriba pultidan</b> tajriba boshlang. B2 sport zalida <b>maxsus zarbalar turniri</b> bo'lyapti, B3 <b>ma'lumot amaliyoti xonasida</b> esa kartalar bilan haqiqiy ma'lumot ustida ishlash mumkin.",
+    "Добро пожаловать в белую лабораторию. Сегодня вас ведут стажёры <b>Сия</b> и <b>Моа</b>. Гуляйте, <b>нажимайте</b> на участников, чтобы поговорить, и запускайте эксперименты с <b>пульта</b> ниже. А в спортзале на B2 идёт <b>турнир суперприёмов</b>, а в <b>практикуме по данным</b> на B3 можно работать с настоящими данными по карточкам."),
   wel_h:L6("어서 오세요, 휴먼!","Welcome, human!","欢迎光临，人类！","ようこそ、ヒューマン！","Xush kelibsiz, inson!","Добро пожаловать, человек!"),
   wel_b:L6("처음이라면 인턴에게 안내를 받아 보세요. <b>시아</b>는 1층 연구 구역을, <b>모아</b>는 층마다 무엇이 있는지 알려 줍니다. 노란 안내판 <b>박사 소개</b>와 <b>★ 박사 연구실적</b>도 눌러 볼 수 있어요.",
     "First time? Let an intern guide you. <b>Sia</b> shows the 1F research zones; <b>Moa</b> explains what's on each floor. You can also open the yellow signs <b>About the Doctor</b> and <b>★ Research record</b>.",
@@ -821,6 +823,7 @@ const TOURS={
     [470,500,"moa_idle","E07",L6("실험은 아래 실험 콘솔에서 골라요. 출력을 올릴수록 사고도 대박도 잘 나요. 사고가 나도 3초면 정상으로 돌아오니 걱정 마세요~","Pick experiments on the console below. The higher the power, the more accidents and jackpots. Even if something goes wrong, it's back to normal in 3 seconds, so don't worry~","实验在下方的实验控制台选择。输出越高，事故和大成功都越容易发生。就算出了事故，3秒就恢复正常，别担心~","実験は下の実験コンソールで選びます。出力を上げるほど事故も大当たりも起きやすいです。事故が起きても3秒で元に戻るので心配いりません〜","Tajribalarni pastdagi pultdan tanlaysiz. Quvvat qancha yuqori bo'lsa, avariya ham, omad ham shuncha ko'p. Avariya bo'lsa ham 3 soniyada me'yorga qaytadi, xavotir olmang~","Эксперименты выбирают на пульте внизу. Чем выше мощность, тем больше аварий и джекпотов. Даже если что-то случится, через 3 секунды всё вернётся в норму~")],
     [990,215,"moa_wave","E08",L6("이 엘리베이터로 아래층에 갈 수 있어요. 지하 1층은 서버실이에요. 그동안 만든 결과물이 랙 10개에 나뉘어 있어요.","This elevator takes you downstairs. B1 is the server room—everything we've made is stored across 10 racks.","乘这部电梯可以去楼下。地下1层是服务器机房，至今做的成果分存在10个机架里。","このエレベーターで下の階に行けます。地下1階はサーバールーム。これまでの成果物が10台のラックに分かれて入っています。","Bu lift bilan pastki qavatlarga tushish mumkin. B1 — server xonasi, shu paytgacha yaratilgan barcha natijalar 10 ta javonda saqlanadi.","На этом лифте можно спуститься вниз. B1 — серверная: всё, что мы сделали, хранится в 10 стойках.")],
     [990,215,"moa_cheer","E12",L6("지하 2층은 체력단련실이에요! 식구들이 연구에서 나온 필살기로 겨뤄요. 시아 선배가 심판일 땐 엄청 엄격해요. 저는 응원 담당!","B2 is the gym! The crew battle with special moves born from research. When Sia referees, she's super strict. I'm on cheering duty!","地下2层是体能训练室！成员们用研究中诞生的必杀技一决胜负。Sia 前辈当裁判时超级严格。我负责加油！","地下2階はトレーニング室です！みんなが研究から生まれた必殺技で競います。シア先輩が審判のときはすごく厳しいんですよ。わたしは応援担当！","B2 — sport zali! A'zolar tadqiqotdan tug'ilgan maxsus zarbalar bilan bellashadi. Sia hakam bo'lganda juda qattiqqo'l. Men esa qo'llab-quvvatlayman!","B2 — спортзал! Команда сражается суперприёмами из исследований. Когда судит Сия, она очень строгая. А я — группа поддержки!")],
+    [990,215,"moa_wave","E08",L6("지하 3층은 데이터 실습실이에요! 하루 선배와 제가 안내하고, X1·X2·X3가 실습 조교예요. 출입카드 한 장이 실습 하나예요~","B3 is the Data Practice Room! Haru and I guide you there, and X1, X2 and X3 are practice assistants. One pass card is one exercise~","地下3层是数据实践室！小春前辈和我负责引导，X1·X2·X3 是实践助教。一张通行卡就是一项实践~","地下3階はデータ実習室です！ハル先輩とわたしが案内して、X1・X2・X3が実習助手です。入館カード1枚が実習1つですよ〜","B3 — ma'lumot amaliyoti xonasi! Haru va men yo'l ko'rsatamiz, X1·X2·X3 — amaliyot yordamchilari. Bitta karta — bitta mashq~","B3 — практикум по данным! Мы с Хару проведём вас, а X1, X2 и X3 — ассистенты. Один пропуск — одно упражнение~")],
     [990,215,"moa_wave","E19",L6("위로 올라가면 2층, 조수 하루 선배의 3차원 실험실이에요! 방 전체가 x·y·z 좌표로 되어 있고, 선배가 실험대 사이를 오가며 실험해요.","Go up to 2F for Haru's 3D Lab! The whole room is an x·y·z coordinate grid, and Haru walks between the benches running experiments.","往上到 2 楼就是小春前辈的三维实验室！整个房间都是 x·y·z 坐标，前辈在实验台之间来回做实验。","上の2階はハル先輩の3次元実験室です！部屋全体がx・y・zの座標でできていて、先輩が実験台を行き来して実験しています。","Yuqoriga, 2-qavatga chiqsangiz — Haru opaning 3D laboratoriyasi! Butun xona x·y·z koordinatalaridan iborat, opa stollar orasida tajriba o'tkazadi.","Наверху, на 2-м этаже, — 3D-лаборатория Хару! Вся комната — сетка координат x·y·z, и Хару ходит между стендами и ставит опыты.")],
     [930,575,"moa_idle","E15",L6("저분들은… No.007부터 009까지, 아직 이름이 없는 식구들이에요. 저도 잘 몰라요! 그래도 인사하면 꾸벅 해 줘요.","Those three… are No.007 to 009, members who don't have names yet. I don't know much either! But if you say hi, they bow back.","那几位……是 No.007 到 009，还没有名字的成员。我也不太清楚！不过打招呼的话，他们会鞠躬回礼哦。","あの方たちは…No.007から009、まだ名前のないメンバーです。わたしもよく知らないんです！でも挨拶するとぺこりと返してくれますよ。","Ana u uchtasi… No.007 dan 009 gacha, hali ismi yo'q a'zolar. Men ham ko'p narsa bilmayman! Lekin salom bersangiz, ta'zim qilib javob berishadi.","Эти трое… No.007–009, участники, у которых пока нет имён. Я и сама мало знаю! Но если поздороваться, они кланяются в ответ.")],
     [620,660,"moa_clap","E01",L6("나가는 문은 아래쪽 가운데예요. 안내는 여기까지! 또 놀러 오세요~ 다음엔 따뜻한 차 준비해 둘게요!","The exit is at the bottom center. That's the end of my tour! Come visit again~ I'll have warm tea ready next time!","出口在下方中间。导览就到这里！欢迎再来玩~下次我会准备好热茶！","出口は下の真ん中です。ご案内はここまで！また遊びに来てくださいね〜次は温かいお茶を用意しておきます！","Chiqish pastki o'rtada. Sayohat shu yerda tugadi! Yana keling~ Keyingi safar issiq choy tayyorlab qo'yaman!","Выход — внизу по центру. На этом экскурсия всё! Приходите ещё~ В следующий раз приготовлю тёплый чай!")]
@@ -1009,7 +1012,7 @@ const SCENES={
     ]})
 };
 let SC=SCENES.F1;
-const allSpots=()=>SCENES.F1.spots.concat(SCENES.B1.spots,SCENES.B2.spots);
+const allSpots=()=>Object.values(SCENES).flatMap(x=>x.spots);
 const spotById=id=>allSpots().find(s=>s.id===id&&(SC.spots.includes(s)))||allSpots().find(s=>s.id===id);
 
 /* ---------- server room data (servers.csv, possibly from another repo) ---------- */
@@ -1058,7 +1061,7 @@ const linkify=s=>esc(s).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" targe
 
 /* ---------- elevator state ---------- */
 let elevDoor=0, elevForce=0, travelling=false;
-const elevOf=()=>SC.id==="F1"?ELEV_F1:SC.id==="B2"?ELEV_B2:ELEV_B1;
+const elevOf=()=>SC.id==="F1"?ELEV_F1:SC.id==="B2"?ELEV_B2:SC.id==="B3"?ELEV_B3:ELEV_B1;
 function elevNear(){ const e=elevOf(); return Math.abs(player.x-e.x)<110 && Math.abs(player.y-(e.doorY+50))<90; }
 
 /* ---------- pre-rendered backgrounds ---------- */
@@ -1363,6 +1366,7 @@ const au=new Audio(); au.preload="auto";
 try{ OST.on=localStorage.getItem("alt_ost")==="1"; const v=parseFloat(localStorage.getItem("alt_ost_vol")); if(v>=0&&v<=1) OST.vol=v; }catch(e){}
 function ostSpace(s){
   s=String(s||"").replace(/\s/g,"").toUpperCase();
+  if(/^(B3|지하3층?|실습|LAB3)/.test(s)) return "B3";
   if(/^(B2|지하2층?|체력|GYM)/.test(s)) return "B2";
   if(/^(B1|지하1층?|서버실)/.test(s)||s.includes("서버")) return "B1";
   if(/^(1F|F1|1층|1|연구실)/.test(s)||s.includes("연구실")) return "F1";
@@ -1629,6 +1633,10 @@ function draw(t){
     if(B2BG) ctx.drawImage(B2BG,0,0,1120,720);
     drawScoreboard(ctx,t); drawElevator(ctx,t); drawRingBack(ctx);
     list=[{y:GRING.y1+2,ringFront:true},{y:400,bags:true}]; drawGymActors(list);
+  } else if(SC.id==="B3"){
+    if(B3BG) ctx.drawImage(B3BG,0,0,1120,720);
+    drawB3Dyn(ctx,t); drawElevator(ctx,t);
+    list=[]; for(const k in B3A){ if(B3A[k].k===playerKey) continue; list.push({y:B3A[k].y,gym:B3A[k],b3:true}); }
   } else {
     if(B1BG) ctx.drawImage(B1BG,0,0,1376,900);
     drawPortal(ctx,t); drawElevator(ctx,t);
@@ -1642,7 +1650,7 @@ function draw(t){
     if(o.core){ drawCore(ctx,t); continue; }
     if(o.ringFront){ drawRingFront(ctx); continue; }
     if(o.bags){ drawBags(ctx,t); continue; }
-    if(o.gym){ const b=drawStrip(ctx,o.gym,now()); if(b) heads.push(Object.assign(b,{k:o.gym.k,n:o.gym,gym:true})); continue; }
+    if(o.gym){ const b=drawStrip(ctx,o.gym,now()); if(b) heads.push(Object.assign(b,{k:o.gym.k,n:o.gym,gym:true,b3:!!o.b3})); continue; }
     if(o.p){ if(SC.id==="B2"&&FIGHT&&FIGHT.hidePlayer) continue; const b=drawChar(ctx,playerKey,player.x,player.y,t,{moving:player.moving,step:player.step,dir:player.dir,ph:0,idle:0}); if(b) heads.push(Object.assign(b,{k:playerKey,me:true})); }
     else { const n=o.n; const b=drawChar(ctx,n.k,n.x,n.y,t,{moving:!!n.moving,step:t,dir:n.dir,ph:n.ph,idle:n.idle}); if(b) heads.push(Object.assign(b,{k:n.k,n})); }
   }
@@ -1657,6 +1665,7 @@ function draw(t){
   for(const hd of heads){
     const yTop=toS(0,hd.top)[1], fx_=hd.me? toS(player.x,0)[0] : toS(hd.n.x,0)[0];
     if(fx_<-30||fx_>cssW+30||yTop>cssH+20) continue;
+    if(hd.b3){ tag(ctx,fx_,yTop-4,b3Name(hd.k),CREW[hd.k].secret?"#7fe3b0":"#4de0d0"); if(drawEmote(ctx,hd.k,fx_,yTop-22,t)) continue; if(!(talk&&talk.k===hd.k)){ const ln=b3Bubble(hd.k); if(ln) bubble(ctx,fx_,yTop-26,ln,null); } continue; }
     if(!hd.me&&CREW[hd.k].secret){ if(drawEmote(ctx,hd.k,fx_,yTop-6,t)) continue; if(!mode&&hd.n.line%3===hd.k.charCodeAt(1)%3) bubble(ctx,fx_,yTop-6,L(TALK[hd.k][hd.n.line%TALK[hd.k].length][1]),null); continue; }
     if(hd.me){ tag(ctx,fx_,yTop-4,T("me",{n:crewName(hd.k)}),"#e8a24b"); drawEmote(ctx,hd.k,fx_,yTop-22,t); continue; }
     tag(ctx,fx_,yTop-4,crewName(hd.k),"#4de0d0");
@@ -1705,6 +1714,7 @@ cv.addEventListener("pointerdown",e=>{
   cv.focus({preventScroll:true}); if(travelling) return;
   const r=cv.getBoundingClientRect(), wx=cam.x+(e.clientX-r.left)/zoom, wy=cam.y+(e.clientY-r.top)/zoom;
   const hit=[...heads].reverse().find(h=>wx>=h.x0-6&&wx<=h.x1+6&&wy>=h.top-10&&wy<=h.y+6);
+  if(hit&&hit.b3){ b3Talk(hit.k); return; }
   if(hit){ const pk=registerPoke(hit.k); if(pk) showExpr(hit.k,pk,true); else startTalk(hit.k); return; }
   const target=SC.spots.find(s=>inR(wx,wy,s.r))||null;
   walkTo(target?target.x:wx,target?target.y:wy,target);
@@ -1793,7 +1803,7 @@ function typeLine(full,animate){
   if(!animate||matchMedia("(prefers-reduced-motion: reduce)").matches){ dTx.textContent=full; return; }
   let i=0; dTx.textContent=""; typer=setInterval(()=>{ i+=2; dTx.textContent=full.slice(0,i); if(i>=full.length){clearInterval(typer);typer=null} },30);
 }
-function nextLine(){ if(!talk) return; if(talk.tour){ tourNext(); return; } if(typer){ clearInterval(typer); typer=null; dTx.textContent=dTx.dataset.full; return; } talk.i=(talk.i+1)%TALK[talk.k].length; talk.free=false; showLine(true); }
+function nextLine(){ if(!talk) return; if(talk.b3){ b3Talk(talk.k); return; } if(talk.tour){ tourNext(); return; } if(typer){ clearInterval(typer); typer=null; dTx.textContent=dTx.dataset.full; return; } talk.i=(talk.i+1)%TALK[talk.k].length; talk.free=false; showLine(true); }
 function closeDlg(){ if(TOUR){ endTour(); return; } talk=null; dlg.hidden=true; clearInterval(typer); typer=null; }
 document.getElementById("dNext").addEventListener("click",nextLine);
 document.getElementById("dExpr").addEventListener("click",()=>{ if(talk) exprGallery(talk.k); });
@@ -1825,6 +1835,9 @@ function inspect(s){
   if(s.id==="core"){ coreInfo(); return; }
   if(s.id==="xs"){ xsInfo(); return; }
   if(s.id==="ring"){ gymInfo(); return; }
+  if(s.id==="b3gate"||s.id==="b3board"){ b3Info("welcome"); return; }
+  if(B3DESK[s.id]){ b3Info(s.id); return; }
+  if(s.id==="b3dc"){ b3Info("dc"); return; }
   if(s.id==="board"){ recordInfo(); return; }
   if(s.id==="bag"){ bagInfo(true); return; }
   if(s.owner==="sia"||s.owner==="moa"){ internInfo(s.owner,s); return; }
@@ -1873,6 +1886,7 @@ function welcome(){
 }
 document.getElementById("goTour").addEventListener("click",()=>{ if(SC.id!=="F1"){ toast("🛗 1F · "+T("tour_h"),"bad"); return; } tourMenu(); });
 document.getElementById("goGym").addEventListener("click",()=>{ if(SC.id==="B2"){ gymInfo(); return; } toast(T("gym_f1"),"good"); const s=SC.spots.find(x=>x.id==="elev"); closeDlg(); if(Math.hypot(player.x-s.x,player.y-s.y)<70) openElev(); else walkTo(s.x,s.y,s); cv.focus({preventScroll:true}); });
+document.getElementById("goLab3").addEventListener("click",()=>{ if(SC.id==="B3"){ b3Info("welcome"); return; } toast(T("b3_f1"),"good"); const s=SC.spots.find(x=>x.id==="elev"); closeDlg(); if(!s){ openElev(); return; } if(Math.hypot(player.x-s.x,player.y-s.y)<70) openElev(); else walkTo(s.x,s.y,s); });
 document.getElementById("goDoc").addEventListener("click",()=>{ const s=spotById("docinfo"); if(SC.id==="F1") walkTo(s.x,s.y,null); inspect(s); });
 document.getElementById("goRes").addEventListener("click",()=>{ const s=spotById("research"); if(SC.id==="F1") walkTo(s.x,s.y,null); inspect(s); });
 document.getElementById("goGuard").addEventListener("click",()=>{
@@ -2179,6 +2193,161 @@ function coreInfo(){
   info.querySelectorAll("[data-rack]").forEach(b=>b.onclick=()=>{ const s=spotById("rack"+b.dataset.rack); walkTo(s.x,s.y,null); rackInfo(+b.dataset.rack); });
 }
 
+
+/* ======================================================================
+   B3: data practice room — Haru and Moa guide; X1·X2·X3 are practice assistants.
+   Cards: ahnboat_lab_cover_status data/practice_cards.json (시아·모아의 데이터 실습 카드).
+   ====================================================================== */
+const PC_URL="https://adminmrobo.github.io/ahnboat_lab_cover_status/data/practice_cards.json";
+const PC_PAGE="https://adminmrobo.github.io/ahnboat_lab_cover_status/practice_cards.html";
+const FT_DC="https://adminmrobo.github.io/fintech_data_analysis/index.html#tower";
+const COLAB_NEW="https://colab.research.google.com/#create=true";
+Object.assign(UI,{
+  b3_name:L6("지하 3층 · 데이터 실습실","Basement 3 · Data Practice Room","地下3层 · 数据实践室","地下3階・データ実習室","Yerto'la 3 · Ma'lumot amaliyoti xonasi","Подвал 3 · Практикум по данным"),
+  sign_gate:L6("출입 게이트","Pass gate","通行闸门","入館ゲート","Kirish darvozasi","Пропускной турникет"),
+  sign_cboard:L6("실습 카드 보드","Practice card board","实践卡展板","実習カードボード","Amaliyot kartalari taxtasi","Доска карточек"),
+  sign_d1:L6("입문·기초 실습대","Starter · Basic desk","入门·基础实践台","入門・基礎 実習台","Boshlang'ich · asosiy stol","Стол: старт и основы"),
+  sign_d2:L6("중급 실습대","Intermediate desk","中级实践台","中級 実習台","O'rta daraja stoli","Стол: средний уровень"),
+  sign_d3:L6("실전 실습대","Advanced desk","实战实践台","実戦 実習台","Amaliy daraja stoli","Стол: практика"),
+  sign_dc:L6("데이터센터 단말","Data-center terminal","数据中心终端","データセンター端末","Ma'lumot markazi terminali","Терминал дата-центра"),
+  b3_h:L6("지하 3층 데이터 실습실","B3 Data Practice Room","地下3层 数据实践室","地下3階 データ実習室","B3 ma'lumot amaliyoti xonasi","Практикум по данным на B3"),
+  b3_desc:L6("시아·모아의 데이터 실습 카드로 들어오는 실습실이에요. 출입카드 한 장이 실습 하나 — 연구실 콘텐츠에서 배운 모델을 실제 금융 데이터로 직접 검증해요. 조수 하루와 인턴 모아가 안내하고, X1·X2·X3가 실습 조교로 도와요.",
+    "The practice room you enter with Sia & Moa's data practice cards. One pass = one exercise: test a model you learned in the lab's content on real financial data. Assistant Haru and intern Moa guide you; X1, X2 and X3 help as practice assistants.",
+    "这是凭 Sia·Moa 数据实践卡进入的实践室。一张通行卡就是一项实践——用真实金融数据亲自验证在研究室内容中学到的模型。助手小春和实习生 Moa 负责引导，X1·X2·X3 担任实践助教。",
+    "シア・モアのデータ実習カードで入る実習室です。入館カード1枚が実習1つ — 研究室のコンテンツで学んだモデルを実際の金融データで検証します。助手ハルとインターンのモアが案内し、X1・X2・X3が実習助手として手伝います。",
+    "Sia va Moaning ma'lumot amaliyoti kartalari bilan kiriladigan xona. Bitta karta — bitta mashq: laboratoriya kontentida o'rgangan modelni haqiqiy moliyaviy ma'lumotda tekshirasiz. Yordamchi Haru va amaliyotchi Moa yo'l ko'rsatadi, X1·X2·X3 amaliyot yordamchilari.",
+    "Практикум, куда входят по карточкам Сии и Моа. Один пропуск — одно упражнение: проверить модель из материалов лаборатории на реальных финансовых данных. Ведут ассистентка Хару и стажёр Моа, помогают ассистенты X1, X2 и X3."),
+  b3_steps:L6("① 카드 고르기 → ② 데이터 받기(1F 데이터 센터) → ③ Colab에 코드 붙여 넣기 → ④ 결과를 카드의 「연구실이 돌려 본 결과」와 맞춰 보기",
+    "① Pick a card → ② get the data (1F data center) → ③ paste the code into Colab → ④ compare with the card's lab result",
+    "① 选卡 → ② 取数据（1F 数据中心）→ ③ 把代码粘贴到 Colab → ④ 与卡上的「研究室运行结果」核对",
+    "① カードを選ぶ → ② データを受け取る（1F データセンター）→ ③ Colabにコードを貼る → ④ カードの「研究室で回した結果」と照らし合わせる",
+    "① Karta tanlang → ② ma'lumot oling (1F ma'lumot markazi) → ③ kodni Colabga qo'ying → ④ natijani kartadagi laboratoriya natijasi bilan solishtiring",
+    "① Выберите карточку → ② возьмите данные (дата-центр 1F) → ③ вставьте код в Colab → ④ сверьте с результатом лаборатории на карточке"),
+  b3_all:L6("🎫 전체 카드 보기","🎫 See all cards","🎫 查看全部卡片","🎫 すべてのカード","🎫 Barcha kartalar","🎫 Все карточки"),
+  b3_dc_btn:L6("🗄 1F 데이터 센터 · 데이터 내역서","🗄 1F data center · data inventory","🗄 1F 数据中心 · 数据清单","🗄 1F データセンター・データ明細書","🗄 1F ma'lumot markazi · ro'yxat","🗄 Дата-центр 1F · реестр данных"),
+  b3_colab:L6("Colab 새 노트 ↗","New Colab notebook ↗","Colab 新笔记本 ↗","Colab 新規ノート ↗","Yangi Colab daftari ↗","Новый блокнот Colab ↗"),
+  b3_cards_h:L6("실습 카드 {n}장","{n} practice cards","{n} 张实践卡","実習カード {n}枚","{n} ta amaliyot kartasi","Карточек: {n}"),
+  b3_loading:L6("카드를 불러오는 중…","Loading cards…","正在加载卡片…","カードを読み込み中…","Kartalar yuklanmoqda…","Загружаем карточки…"),
+  b3_fail:L6("카드 목록을 불러오지 못했어요. 아래 '전체 카드 보기'로 열어 주세요.","Couldn't load the card list. Please open 'See all cards' below.","无法加载卡片列表。请点下方「查看全部卡片」。","カード一覧を読み込めませんでした。下の「すべてのカード」から開いてください。","Kartalar ro'yxati yuklanmadi. Pastdagi 'Barcha kartalar'ni oching.","Не удалось загрузить список. Откройте «Все карточки» ниже."),
+  b3_desk:L6("{x} 조교의 {d}","{d} with assistant {x}","{x} 助教的{d}","{x}助手の{d}","{x} yordamchining {d}","{d} — ассистент {x}"),
+  b3_desk_tip:L6("조교는 말 대신 몸짓으로 도와요. 막히면 카드의 「무엇을 보고 판정하나」를 먼저 읽어 보세요.","The assistants help with gestures rather than words. If you get stuck, read the card's 'what to judge by' first.","助教不说话，用手势帮忙。卡住时先读卡片上的「看什么来判定」。","助手は言葉の代わりに身ぶりで手伝います。迷ったらカードの「何を見て判定するか」を先に読んでください。","Yordamchilar so'z bilan emas, imo-ishora bilan yordam beradi. Qiynalsangiz, kartadagi 'nimaga qarab baholash'ni o'qing.","Ассистенты помогают жестами. Если застряли, сначала прочтите на карточке «по чему судить»."),
+  b3_dc_h:L6("데이터센터 단말","Data-center terminal","数据中心终端","データセンター端末","Ma'lumot markazi terminali","Терминал дата-центра"),
+  b3_dc_desc:L6("실습 데이터는 핀테크 데이터 연구실의 지하 데이터센터(1F 데이터 센터)에 있어요. 데이터 내역서에서 파일마다 행·열·크기와 쓰는 층을 보고, Colab 코드를 바로 복사할 수 있어요.","Practice data lives in the Fintech Data Lab's underground data center (1F data center). The inventory shows rows, columns, size and floors for each file, with Colab code you can copy.","实践数据位于核心金融数据研究室的地下数据中心（1F 数据中心）。数据清单列出每个文件的行·列·大小和使用楼层，并可直接复制 Colab 代码。","実習データはフィンテック・データ研究室の地下データセンター（1F データセンター）にあります。データ明細書でファイルごとの行・列・サイズと使う階を確認し、Colabコードをすぐコピーできます。","Amaliyot ma'lumotlari fintex ma'lumot laboratoriyasining yer osti ma'lumot markazida (1F). Ro'yxatda har bir fayl qator, ustun, hajmi va qavatlari bilan, Colab kodi ham bor.","Учебные данные — в подземном дата-центре лаборатории финтех-данных (1F). В реестре для каждого файла есть строки, столбцы, размер, этажи и код для Colab."),
+  b3_btn:L6("🎫 데이터 실습실","🎫 Data practice","🎫 数据实践室","🎫 データ実習室","🎫 Ma'lumot amaliyoti","🎫 Практикум"),
+  b3_f1:L6("데이터 실습실은 지하 3층이에요. 엘리베이터를 타세요.","The data practice room is on B3. Take the elevator.","数据实践室在地下3层。请乘电梯。","データ実習室は地下3階です。エレベーターへどうぞ。","Ma'lumot amaliyoti xonasi B3 qavatda. Liftga chiqing.","Практикум на B3. Садитесь в лифт."),
+  b3_xtag:L6("{x} · 실습 조교","{x} · practice assistant","{x} · 实践助教","{x}・実習助手","{x} · amaliyot yordamchisi","{x} · ассистент практикума")
+});
+FLOORS.find(f=>f.id==="B3").name=UI.b3_name; FLOORS.find(f=>f.id==="B3").open=true;
+const ELEV_B3={x:96,doorY:150,top:30};
+SCENES.B3=mkScene({id:"B3",w:1120,h:720,cs:.8,toon:true,
+  walk:[[20,186,1100,706]],
+  block:[[110,392,390,462],[430,422,690,492],[730,392,1010,462],[466,226,500,292],[620,226,654,292],[976,170,1086,300]],
+  spots:[
+    {id:"elev",x:96,y:206,lab:()=>T("sign_elev"),r:[30,0,170,180],sign:()=>"🛗 "+T("sign_elev"),sx:96,sy:46,hot:true},
+    {id:"b3gate",x:560,y:330,lab:()=>T("sign_gate"),r:[466,170,654,300],sign:()=>"🎫 "+T("sign_gate"),sx:560,sy:182,hot:true},
+    {id:"b3board",x:300,y:300,lab:()=>T("sign_cboard"),r:[190,140,410,262],sign:()=>T("sign_cboard"),sx:300,sy:158},
+    {id:"b3d1",x:250,y:505,lab:()=>T("sign_d1"),r:[110,330,390,470],sign:()=>"Lv.1–2 · "+T("sign_d1"),sx:250,sy:362},
+    {id:"b3d2",x:560,y:535,lab:()=>T("sign_d2"),r:[430,360,690,500],sign:()=>"Lv.3 · "+T("sign_d2"),sx:560,sy:392},
+    {id:"b3d3",x:870,y:505,lab:()=>T("sign_d3"),r:[730,330,1010,470],sign:()=>"Lv.4 · "+T("sign_d3"),sx:870,sy:362},
+    {id:"b3dc",x:1030,y:330,lab:()=>T("sign_dc"),r:[970,140,1092,305],sign:()=>"🗄 "+T("sign_dc"),sx:1030,sy:158}
+  ]});
+const B3DESK={b3d1:{x:"X1",lv:[1,2],sign:"sign_d1"},b3d2:{x:"X2",lv:[3],sign:"sign_d2"},b3d3:{x:"X3",lv:[4],sign:"sign_d3"}};
+let B3BG=null, B3A={}, PC=null, PC_TRY=null;
+function b3Reset(){
+  B3A={haru:gymActor("asst",[700,322],-1,"idle"),moa:gymActor("moa",[420,322],1,"idle"),
+       x1:gymActor("x1",[250,548],1,"idle"),x2:gymActor("x2",[560,582],1,"idle"),x3:gymActor("x3",[870,548],-1,"idle")};
+}
+function buildB3(){
+  const W=1120,H=720; const c=document.createElement("canvas"); c.width=W*2; c.height=H*2; const g=c.getContext("2d"); g.scale(2,2);
+  // mint tile floor
+  g.fillStyle="#eef7f1"; g.fillRect(0,0,W,H);
+  for(let y=150;y<H;y+=32) tline(g,[[0,y],[W,y]],1,"#d3e8db");
+  for(let x=0;x<W;x+=32) tline(g,[[x,150],[x,H]],1,"#d3e8db");
+  // back wall + banner
+  g.fillStyle="#ffffff"; g.fillRect(0,0,W,150); g.fillStyle="#e6f3ec"; g.fillRect(0,120,W,30); tline(g,[[0,150],[W,150]],3); tline(g,[[0,120],[W,120]],1.5,"#b6d3c2");
+  tbox(g,300,14,520,52,"#ffffff",{r:10,sh:5}); g.fillStyle="#1f9e66"; rr(g,306,20,508,40,8); g.fill();
+  ttext(g,560,48,"AHN-BOAT LAB  B3  ·  DATA PRACTICE ROOM",22,"#fff");
+  // wall screens with charts
+  [[230,76],[830,76]].forEach(([x,y],k)=>{ tbox(g,x-62,y-4,124,40,"#1d2433",{r:6,sh:3});
+    const pts=[]; for(let i=0;i<10;i++) pts.push([x-54+i*12,y+26-((k?[3,8,6,12,10,16,14,20,18,24]:[18,14,20,9,12,6,10,4,8,2])[i])]); tline(g,pts,2,k?"#f2c744":"#7fe3b0"); });
+  // card board (cork) with pinned passes
+  tbox(g,194,150,212,96,"#e9d3b0",{r:8,sh:4});
+  const pcol=["#7a5cc4","#2f6fbf","#1f9e66","#c98a12","#d9668f","#2f6fbf"];
+  for(let i=0;i<6;i++){ const x=206+(i%3)*66, y=160+Math.floor(i/3)*42; tbox(g,x,y,58,34,"#fff",{r:4,sh:2,lw:1.6}); g.fillStyle=pcol[i]; g.fillRect(x+1,y+1,56,8); tcirc(g,x+29,y+2,3,3,"#d9668f",1.2); g.fillStyle="#cfd6df"; g.fillRect(x+6,y+14,14,14); g.fillRect(x+24,y+16,28,3); g.fillRect(x+24,y+22,20,3); }
+  // gate: two pillars, glass flaps, reader
+  [[466,226],[620,226]].forEach(([x,y])=>{ tfurn(g,x,y+40,34,26,64,"#dfe7ef","#b9c6d6"); });
+  g.fillStyle="rgba(127,195,224,.45)"; g.fillRect(500,232,40,46); g.fillRect(580,232,40,46); g.lineWidth=2; g.strokeStyle=INK; g.strokeRect(500,232,40,46); g.strokeRect(580,232,40,46);
+  tbox(g,540,206,40,30,"#1d2433",{r:5,sh:3}); tcirc(g,560,221,6,6,"#7fe3b0",1.6);
+  rug(g,480,296,160,40,"#fff4d6","#e0a92a"); ttext(g,560,322,"B3 PASS",14,"#a8630a");
+  // three practice desks with monitors
+  const desk=(x0,x1,y,col,lab)=>{ tfurn(g,x0,y,x1-x0,46,26,"#ffffff","#e7ecf2");
+    const n=Math.round((x1-x0)/90); for(let i=0;i<n;i++){ const mx=x0+20+i*((x1-x0-40)/Math.max(1,n-1))-26;
+      tbox(g,mx,y-62,52,36,"#1d2433",{r:4,sh:2,lw:2}); const lp=[]; for(let j=0;j<6;j++) lp.push([mx+6+j*8,y-34-((j*7+i*5)%18)]); tline(g,lp,1.6,col); tline(g,[[mx+26,y-26],[mx+26,y-18]],3); }
+    tbox(g,x0+8,y+30,58,18,col,{r:5,sh:2,lw:1.6}); ttext(g,x0+37,y+44,lab,12,"#fff","center","'IBM Plex Mono',monospace"); };
+  desk(110,390,416,"#7a5cc4","LV.1-2"); desk(430,690,446,"#2f6fbf","LV.3"); desk(730,1010,416,"#d9668f","LV.4");
+  // data-center terminal (cabinet)
+  tfurn(g,976,300,110,40,130,"#2b2f33","#3a3f4a");
+  for(let i=0;i<5;i++){ g.fillStyle="#1d2433"; g.fillRect(990,180+i*20,82,12); g.fillStyle=["#7fe3b0","#f2c744","#7fe3b0","#4de0d0","#d9668f"][i]; g.fillRect(994,184+i*20,6,4); }
+  ttext(g,1031,170,"1F DATA ↑",12,"#f2c744","center","'IBM Plex Mono',monospace");
+  // plants
+  plantPot(g,60,660); plantPot(g,1070,660,.9);
+  B3BG=c;
+}
+function drawB3Dyn(g,t){
+  const a=.45+.45*Math.sin(t*3); g.save(); g.globalAlpha=a; tcirc(g,560,221,6,6,"#f2c744",0); g.restore();
+  g.save(); g.globalAlpha=.25+.2*Math.sin(t*5); g.fillStyle="#7fe3b0"; g.fillRect(990,180+((Math.floor(t*2))%5)*20,82,12); g.restore();
+}
+const B3_BUB={
+  asst:L6("출입카드는 게이트에서!","Passes at the gate!","通行卡在闸门领取！","入館カードはゲートで！","Kartalar darvozada!","Пропуска — у турникета!"),
+  moa:L6("카드는 보드에 있어요~","Cards are on the board~","卡片在展板上~","カードはボードにあります〜","Kartalar taxtada~","Карточки на доске~"),
+  x1:L6("(입문·기초 여기요)","(Starter & basic here)","（入门·基础在这）","（入門・基礎はこちら）","(Boshlang'ich shu yerda)","(Старт и основы — здесь)"),
+  x2:L6("(삑) 중급 준비 완료","(beep) Intermediate ready","（哔）中级准备完毕","（ピッ）中級 準備OK","(pip) O'rta daraja tayyor","(бип) Средний уровень готов"),
+  x3:L6("(…) 실전은 이쪽","(…) Advanced this way","（……）实战在这边","（…）実戦はこちら","(…) Amaliy daraja shu yoqda","(…) Практика — сюда")
+};
+const B3_TALK={
+  asst:[["E13",L6("어서 오세요, 지하 3층 데이터 실습실이에요! 오늘은 제가 출입 게이트를, 모아가 카드 보드를 맡았어요.","Welcome to the B3 Data Practice Room! Today I'm on the pass gate and Moa has the card board.","欢迎来到地下3层数据实践室！今天我负责通行闸门，Moa 负责卡片展板。","地下3階データ実習室へようこそ！今日はわたしが入館ゲート、モアがカードボードの担当です。","B3 ma'lumot amaliyoti xonasiga xush kelibsiz! Bugun men darvozada, Moa kartalar taxtasida.","Добро пожаловать в практикум на B3! Сегодня я у турникета, а Моа — у доски с карточками.")],
+        ["E08",L6("출입카드 한 장이 실습 하나예요. 게이트에서 카드를 고르면 받을 데이터, Colab 코드, 판정 기준이 차례로 나와요.","One pass is one exercise. Pick a card at the gate and you'll get the data, the Colab code and the judging criterion in order.","一张通行卡就是一项实践。在闸门选卡后，会依次给出数据、Colab 代码和判定标准。","入館カード1枚が実習1つです。ゲートでカードを選ぶと、データ・Colabコード・判定基準が順に出てきます。","Bitta karta — bitta mashq. Darvozada karta tanlasangiz, ma'lumot, Colab kodi va baholash mezoni ketma-ket chiqadi.","Один пропуск — одно упражнение. Выберите карточку у турникета: данные, код для Colab и критерий оценки появятся по порядку.")],
+        ["E07",L6("데이터는 핀테크 데이터 연구실의 1F 데이터 센터에서 바로 읽어 와요. 내려받을 필요 없이 코드만 붙여 넣으면 돼요.","The data is read straight from the Fintech Data Lab's 1F data center. No downloads—just paste the code.","数据直接从核心金融数据研究室的 1F 数据中心读取。无需下载，粘贴代码即可。","データはフィンテック・データ研究室の1F データセンターから直接読み込みます。ダウンロード不要、コードを貼るだけです。","Ma'lumot fintex laboratoriyasining 1F ma'lumot markazidan to'g'ridan-to'g'ri o'qiladi. Yuklab olish shart emas — faqat kodni qo'ying.","Данные читаются прямо из дата-центра 1F лаборатории финтех-данных. Ничего скачивать не нужно — просто вставьте код.")],
+        ["E12",L6("결과가 카드의 「연구실이 돌려 본 결과」와 같으면 성공! 다르면 X1·X2·X3 조교에게 물어보세요.","If your result matches the card's lab result, you've got it! If not, ask assistants X1, X2 or X3.","结果与卡片上的「研究室运行结果」一致就成功了！不一致就去问 X1·X2·X3 助教。","結果がカードの「研究室で回した結果」と同じなら成功！違ったらX1・X2・X3助手に聞いてください。","Natija kartadagi laboratoriya natijasiga mos kelsa — muvaffaqiyat! Bo'lmasa, X1·X2·X3 dan so'rang.","Если результат совпал с результатом лаборатории — успех! Если нет, спросите ассистентов X1, X2, X3.")]],
+  moa:[["E13",L6("안녕하세요~ 인턴 모아예요! 실습 카드는 난이도 순으로 이 보드에 붙어 있어요.","Hello~ I'm Moa! The practice cards are pinned on this board in order of difficulty.","你好~我是实习生 Moa！实践卡按难度贴在这块展板上。","こんにちは〜インターンのモアです！実習カードは難易度順にこのボードに貼ってあります。","Salom~ Men Moaman! Amaliyot kartalari qiyinlik bo'yicha shu taxtada.","Привет~ Я Моа! Карточки висят на этой доске по уровню сложности.")],
+       ["E08",L6("처음이면 왼쪽 X1 조교의 입문·기초 실습대부터! 가운데 X2는 중급, 오른쪽 X3는 실전이에요.","New here? Start at assistant X1's starter & basic desk on the left! X2 in the middle is intermediate, X3 on the right is advanced.","第一次来的话，从左边 X1 助教的入门·基础实践台开始！中间 X2 是中级，右边 X3 是实战。","初めてなら左のX1助手の入門・基礎実習台から！真ん中のX2は中級、右のX3は実戦です。","Birinchi marta bo'lsa, chapdagi X1 stolidan boshlang! O'rtada X2 — o'rta daraja, o'ngda X3 — amaliy.","Впервые? Начните со стола X1 слева: старт и основы. X2 в центре — средний уровень, X3 справа — практика.")],
+       ["E07",L6("교육자 분은 카드의 「교육자라면」을, 실무자 분은 「실무자라면」을 꼭 봐 주세요~","Educators, check the card's 'For educators'; practitioners, 'For practitioners'~","教育者请看卡片上的「如果你是教育者」，实务人员请看「如果你是实务人员」~","教育者の方はカードの「教育者なら」を、実務者の方は「実務者なら」をぜひ見てください〜","O'qituvchilar kartadagi 'O'qituvchi bo'lsangiz'ni, amaliyotchilar 'Amaliyotchi bo'lsangiz'ni o'qing~","Преподавателям — раздел «Для преподавателя», практикам — «Для практика»~")],
+       ["E12",L6("시아 선배는 위층에서 판정 기준을 정리하고 있어요. 기준은 카드 안에 다 적혀 있어요!","Sia is upstairs sorting out the judging criteria. They're all written on the cards!","Sia 前辈在楼上整理判定标准。标准都写在卡片里了！","シア先輩は上の階で判定基準をまとめています。基準はカードに全部書いてありますよ！","Sia yuqori qavatda baholash mezonlarini tartiblayapti. Mezonlar kartalarda yozilgan!","Сия наверху приводит в порядок критерии. Они все записаны на карточках!")]],
+  x1:[["E13",L6("(꾸벅) …입문·기초 실습대예요.","(bows) …This is the starter & basic desk.","（鞠躬）……这里是入门·基础实践台。","（ぺこり）…入門・基礎の実習台です。","(ta'zim) …Bu boshlang'ich va asosiy stol.","(кланяется) …Это стол для старта и основ.")],["E07",L6("(화면을 가리킨다) …Shift+Enter.","(points at the screen) …Shift+Enter.","（指着屏幕）……Shift+Enter。","（画面を指す）…Shift+Enter。","(ekranni ko'rsatadi) …Shift+Enter.","(указывает на экран) …Shift+Enter.")],["E09",L6("(…천천히 하셔도 돼요.)","(…Take your time.)","（……慢慢来就好。）","（…ゆっくりで大丈夫です。）","(…Shoshilmang.)","(…Не торопитесь.)")]],
+  x2:[["E13",L6("(삑) …중급 실습대. 5겹 교차검증 준비 완료.","(beep) …Intermediate desk. 5-fold cross-validation ready.","（哔）……中级实践台。5 折交叉验证准备完毕。","（ピッ）…中級実習台。5分割交差検証、準備完了。","(pip) …O'rta daraja stoli. 5 qatlamli tekshiruv tayyor.","(бип) …Стол среднего уровня. 5-кратная кросс-валидация готова.")],["E09",L6("(…점수의 흔들림도 같이 보세요.)","(…Look at how much the scores wobble, too.)","（……也请看看分数的波动。）","（…スコアのぶれも一緒に見てください。）","(…Ballarning tebranishiga ham qarang.)","(…Смотрите и на разброс оценок.)")]],
+  x3:[["E13",L6("(…) 실전 실습대. 정답표가 없는 데이터도 있어요.","(…) Advanced desk. Some data comes with no answer key.","（……）实战实践台。有些数据没有答案表。","（…）実戦実習台。正解表のないデータもあります。","(…) Amaliy stol. Ba'zi ma'lumotlarda javoblar jadvali yo'q.","(…) Стол практики. У некоторых данных нет ключа ответов.")],["E10",L6("(…위장 데이터를 조심하세요.)","(…Watch out for disguised data.)","（……小心伪装数据。）","（…偽装データに気をつけて。）","(…Niqoblangan ma'lumotdan ehtiyot bo'ling.)","(…Осторожно с замаскированными данными.)")]]
+};
+const B3_ORDER=["asst","moa","x1","x2","x3"];
+const b3Name=k=>CREW[k]&&CREW[k].secret? T("b3_xtag",{x:k.toUpperCase()}) : crewName(k);
+function b3Bubble(k){ const i=Math.floor(now()/4.5); return B3_ORDER[i%B3_ORDER.length]===k? L(B3_BUB[k]) : null; }
+function b3Talk(k){
+  if(TOUR) endTour();
+  const ls=B3_TALK[k]; if(!ls) return;
+  let i=0; if(talk&&talk.b3&&talk.k===k){ if(typer){ clearInterval(typer); typer=null; dTx.textContent=dTx.dataset.full; return; } i=(talk.i+1)%ls.length; }
+  const [ex,text]=ls[i]; talk={k,i,pose:CREW[k].base,at:now(),e:ex,free:true,b3:true};
+  setPortrait(k,ex); emote(k,ex,3.2); document.getElementById("dExpr").hidden=true;
+  dNm.textContent=b3Name(k); dRl.textContent=T("b3_name"); dPg.textContent=`${i+1} / ${ls.length}`; typeLine(L(text),true);
+  const a=Object.values(B3A).find(x=>x.k===k); if(a){ setA(a,k==="moa"?"clap":(CREW[k].secret?"cheer":"idle")); a.face=player.x<a.x?-1:1; setTimeout(()=>{ if(a) setA(a,"idle"); },2600); }
+}
+async function pcLoad(){ if(PC) return PC; if(!PC_TRY) PC_TRY=getJSON(PC_URL,null).then(d=>{ PC=d&&d.cards?d:null; return PC; }); return PC_TRY; }
+const pcItem=c=>linkItem(`${c.no} · ${c.short}`,`${PC_PAGE}?all=1#${c.key}`,`Lv.${c.level} ${c.level_name} · ${c.cat_name}`);
+const b3Links=()=>`<div class="links"><a class="btn pri" href="${PC_PAGE}?all=1" target="_blank" rel="noopener">${esc(T("b3_all"))}</a><a class="btn" href="${FT_DC}" target="_blank" rel="noopener">${esc(T("b3_dc_btn"))}</a><a class="btn" href="${COLAB_NEW}" target="_blank" rel="noopener">${esc(T("b3_colab"))}</a></div>`;
+async function b3Info(view){
+  view=view||"welcome";
+  const head=(badge,h,body)=>setInfo(`<span class="badge b-done">${esc(badge)}</span><h3>${esc(h)}</h3>${body}`,{b3:view});
+  if(view==="dc"){ head("B3",T("b3_dc_h"),`<div class="row">${pimg("asst_present")}<div class="meta" style="flex:1;min-width:0">${esc(T("b3_dc_desc"))}</div></div>${b3Links()}`); return; }
+  const desk=B3DESK[view];
+  const intro=desk? `<div class="meta">${esc(T("b3_desk_tip"))}</div>` : `<div class="row">${pimg("moa_wave")}<div class="meta" style="flex:1;min-width:0">${esc(T("b3_desc"))}</div></div><div class="meta" style="margin-top:6px">${esc(T("b3_steps"))}</div>`;
+  const title=desk? T("b3_desk",{x:desk.x,d:T(desk.sign)}) : T("b3_h");
+  head("B3",title,intro+`<div class="sec" id="b3sec">${esc(T("b3_loading"))}</div><ul class="items" id="b3list"></ul>`+b3Links());
+  const d=await pcLoad(); if(!lastInfo||lastInfo.b3!==view) return;
+  const sec=document.getElementById("b3sec"), ul=document.getElementById("b3list"); if(!sec||!ul) return;
+  if(!d){ sec.textContent=T("b3_fail"); return; }
+  const cs=desk? d.cards.filter(c=>desk.lv.includes(c.level)) : d.cards;
+  sec.textContent=T("b3_cards_h",{n:cs.length}); ul.innerHTML=cs.map(pcItem).join("");
+}
+function b3Enter(){ SC=SCENES.B3; syncGuards(); ostScene("B3"); const e=elevOf(); player.x=e.x; player.y=e.doorY+56; player.path=null; player.goal=null; near=null; draw.init=0; resize(); }
+
 /* ---------- elevator ---------- */
 const elevEl=document.getElementById("elev"), transEl=document.getElementById("trans");
 function openElev(){
@@ -2210,12 +2379,12 @@ async function travel(f){
   const dir=FLOORS.indexOf(f)>FLOORS.indexOf(from)?"▼":"▲";
   led.textContent=from.code; await wait(reduceMo?200:600); led.textContent=dir; await wait(reduceMo?100:450);
   if(f.page){ led.textContent=f.code; msg.textContent=T("el_arrive",{f:`${f.code} ${L(f.name)}`}); await wait(reduceMo?150:500); location.href=f.page; return; }
-  SC=SCENES[f.id]; syncGuards(); ostScene(f.id); const e=elevOf(); player.x=e.x; player.y=e.doorY+56; player.path=null; player.goal=null; near=null; draw.init=0; resize();
+  SC=SCENES[f.id]; if(f.id==="B3") b3Reset(); syncGuards(); ostScene(f.id); const e=elevOf(); player.x=e.x; player.y=e.doorY+56; player.path=null; player.goal=null; near=null; draw.init=0; resize();
   led.textContent=f.code; msg.textContent=T("el_arrive",{f:`${f.code} ${L(f.name)}`});
   await wait(reduceMo?200:550);
   transEl.hidden=true; elevForce=1; travelling=false; setTimeout(()=>{ if(!elevEl.hidden) return; elevForce=0; },1200);
   toast(T("el_arrive",{f:`${f.code} ${L(f.name)}`}),"good"); emote(playerKey,f.id==="F1"?"E13":"E19",3);
-  if(f.id==="B1") coreInfo(); else if(f.id==="B2") gymInfo(); else welcome();
+  if(f.id==="B1") coreInfo(); else if(f.id==="B2") gymInfo(); else if(f.id==="B3") b3Info("welcome"); else welcome();
   cv.focus({preventScroll:true});
 }
 
@@ -2351,8 +2520,9 @@ function applyLang(){
   cv.setAttribute("aria-label",T("k_hint"));
   setActLabel(); renderEvs(); renderPicker(); renderLists(); renderStats(); ostUI();
   if(talk&&talk.tour){ const tk=TOURS[talk.k][TOUR?TOUR.i:0]; dNm.textContent=crewName(talk.k); dRl.textContent=crewRole(talk.k); typeLine(fill(L(tk[4]),talk.k),false); }
+  else if(talk&&talk.b3){ const ls=B3_TALK[talk.k]; dNm.textContent=b3Name(talk.k); dRl.textContent=T("b3_name"); typeLine(L(ls[talk.i][1]),false); }
   else if(talk){ if(talk.free) { setPortrait(talk.k,talk.e); dNm.textContent=crewName(talk.k); dRl.textContent=crewRole(talk.k); typeLine(exprLine(talk.k,talk.e),false); } else showLine(false); }
-  if(lastInfo){ if(lastInfo.welcome) welcome(); else if(lastInfo.expr) exprGallery(lastInfo.expr); else if(lastInfo.tg) tgInfo(); else if(lastInfo.tour) tourMenu(); else if(lastInfo.gym) gymInfo(); else if(lastInfo.spot){ const s=spotById(lastInfo.spot); if(s) inspect(s); } }
+  if(lastInfo){ if(lastInfo.welcome) welcome(); else if(lastInfo.expr) exprGallery(lastInfo.expr); else if(lastInfo.tg) tgInfo(); else if(lastInfo.tour) tourMenu(); else if(lastInfo.gym) gymInfo(); else if(lastInfo.b3) b3Info(lastInfo.b3); else if(lastInfo.spot){ const s=spotById(lastInfo.spot); if(s) inspect(s); } }
   if(!elevEl.hidden) renderElev();
 }
 function setLang(l){ lang=l; try{localStorage.setItem("alt_lang",l)}catch(e){} applyLang(); }
@@ -2369,9 +2539,10 @@ async function boot(){
   if(cfg) Object.assign(CFG,cfg);
   SRV=await svLoad([CFG.SERVER_CSV_URL,"servers.csv"],FALLBACK_SRV);
   await ostLoad(CFG.OST_PLAYLIST_URL||"ost/ost.csv"); ostBind(); ostUI();
-  buildF1(); buildB1(); buildB2(); gymReset(); if(document.fonts) document.fonts.ready.then(()=>{ buildF1(); buildB2(); });
+  buildF1(); buildB1(); buildB2(); buildB3(); gymReset(); b3Reset(); if(document.fonts) document.fonts.ready.then(()=>{ buildF1(); buildB2(); buildB3(); });
   TASKS=pj.list; PJ_OK=pj.ok; RES=resd;
   buildNPC(); resize(); welcome(); applyLang(); counterInit();
+  if(/^b3$/i.test(new URLSearchParams(location.search).get("floor")||"")){ b3Enter(); b3Info("welcome"); }
   await Promise.all(Object.keys(POSE).map(p=>load(p,P+p+".webp")));
   requestAnimationFrame(frame);
   Object.keys(FM).forEach(id=>load("fs_"+id,A+"fight/"+id+".webp"));
