@@ -36,7 +36,7 @@ footer{color:var(--mute);font-size:13px;padding:30px 0 50px}
 @media (max-width:900px){.roster{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.wrap{padding:0 14px}.hero{grid-template-columns:1fr;text-align:center}.hero img{margin:0 auto;width:120px;height:120px}.top h1{font-size:17px}}
 </style>
-</head>
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
 <body>
 <div class="top"><div class="wrap">
  <a class="btn" href="index.html" id="back">🛗 엘리베이터 · 1층으로</a>
