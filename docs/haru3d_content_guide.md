@@ -258,6 +258,9 @@ EP.10에서 박사 외모를 "참고 그림대로"라고만 적었다가 박사�
 | EP.08 | (4, 0, 22) · 자동 배정 | haru_3d_optimization_01 |
 | EP.09 | (22, 0, 4) · 자동 배정 | haru_3d_unsupervised_learning_01_lab |
 | EP.10 | (10, 0, 22) · 자동 배정 | haru_3d_reinforcement_learning_01_lab |
+| EP.11 | (22, 0, 10) · 자동 배정 | haru_3d_neural_net_learns_01_lab |
+| EP.12 | (16, 0, 22) · 자동 배정 | haru_3d_fish_market_tuning_01_lab |
+| EP.13 | (22, 0, 16) · 자동 배정 | haru_3d_latlon_distance_01_lab |
 
 - 방 크기는 **32 × 12 × 32** (2026-11-27 확장, 이전 20 × 10 × 20). EP.01~05 좌표는 그대로입니다.
 - 실험대끼리는 중심 거리 5 이상, 벽에서 2 이상, 공중 실험대는 바닥 실험대와 수평 거리 3 이상 떨어뜨립니다.
